@@ -19,7 +19,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p dist
-          gh release download nuralix-latest --pattern 'Nuralix-Agent-Android-universal.apk' --dir dist
+          gh release download nuralix-latest --repo "$GITHUB_REPOSITORY" --pattern 'Nuralix-Agent-Android-universal.apk' --dir dist
           ls -l dist
 
       - name: Inspect the APK
