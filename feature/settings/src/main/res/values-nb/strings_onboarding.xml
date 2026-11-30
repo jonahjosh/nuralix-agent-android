@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Sammenkobling</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Koble en annen enhet til OpenCode-serveren på denne maskinen.</string>
     <string name="settings_onboarding_desktop_pair_device">Koble sammen med en enhet</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skann koden med OpenCode-appen på en annen enhet, eller kopier lenken.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Skann koden med Nuralix Agent-appen på en annen enhet, eller kopier lenken.</string>
     <string name="settings_onboarding_desktop_copy_link">Kopier lenke</string>
     <string name="settings_onboarding_desktop_pair_expires">Utløper om 4:52 · Ny kode</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Ny</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\noveralt.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode overalt.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\noveralt.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent overalt.</string>
     <string name="settings_onboarding_subhead">Start oppgaver, svar på spørsmål og se gjennom endringer når du er borte fra skrivebordet.</string>
     <string name="settings_onboarding_instruction">Åpne OpenCode på datamaskinen og gå til Innstillinger → Sammenkobling.</string>
 

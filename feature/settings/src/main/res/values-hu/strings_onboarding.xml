@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Párosítás</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Csatlakoztasson másik eszközt a gép OpenCode-kiszolgálójához.</string>
     <string name="settings_onboarding_desktop_pair_device">Eszköz párosítása</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Olvassa be a kódot az OpenCode alkalmazással egy másik eszközön, vagy másolja ki a linket.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Olvassa be a kódot az Nuralix Agent alkalmazással egy másik eszközön, vagy másolja ki a linket.</string>
     <string name="settings_onboarding_desktop_copy_link">Link másolása</string>
     <string name="settings_onboarding_desktop_pair_expires">Lejár: 4:52 múlva · Új kód</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Új</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nbárhol.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode bárhol.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nbárhol.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent bárhol.</string>
     <string name="settings_onboarding_subhead">Indítson feladatokat, válaszoljon kérdésekre és tekintse át a változásokat az íróasztalától távol is.</string>
     <string name="settings_onboarding_instruction">Nyissa meg az OpenCode-ot a számítógépén, majd válassza a Beállítások → Párosítás menüpontot.</string>
 

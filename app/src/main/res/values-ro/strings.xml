@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Asociezi cu %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode va încerca %1$s și va trece la prima adresă care răspunde.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode se va asocia cu %1$s și va trece la acesta.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode va încerca %1$s și %2$s și va trece la prima adresă care răspunde.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode va încerca %1$s și %2$s și va trece la prima adresă care răspunde.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent va încerca %1$s și va trece la prima adresă care răspunde.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent se va asocia cu %1$s și va trece la acesta.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent va încerca %1$s și %2$s și va trece la prima adresă care răspunde.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent va încerca %1$s și %2$s și va trece la prima adresă care răspunde.</string>
     <string name="app_pairing_confirm_replaces">%1$s Datele de autentificare salvate pentru %2$s pot fi înlocuite.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

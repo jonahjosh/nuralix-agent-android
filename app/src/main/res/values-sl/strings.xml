@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Seznanim s strežnikom %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode bo poskusil naslov %1$s in preklopil na prvi naslov, ki se odzove.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode se bo seznanil s strežnikom %1$s in preklopil nanj.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode bo poskusil naslova %1$s in %2$s ter preklopil na prvega, ki se odzove.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode bo poskusil naslove %1$s in %2$s ter preklopil na prvega, ki se odzove.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent bo poskusil naslov %1$s in preklopil na prvi naslov, ki se odzove.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent se bo seznanil s strežnikom %1$s in preklopil nanj.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent bo poskusil naslova %1$s in %2$s ter preklopil na prvega, ki se odzove.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent bo poskusil naslove %1$s in %2$s ter preklopil na prvega, ki se odzove.</string>
     <string name="app_pairing_confirm_replaces">%1$s Shranjeni prijavni podatki za %2$s bodo morda zamenjani.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

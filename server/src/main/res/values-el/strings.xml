@@ -61,7 +61,7 @@
     <string name="server_error_archiving_unsupported">Αυτός ο διακομιστής δεν υποστηρίζει αρχειοθέτηση. Ενημερώστε το OpenCode στον υπολογιστή σας.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">Το OpenCode δεν έχει άδεια πρόσβασης σε συσκευές του τοπικού δικτύου σας. Ενεργοποιήστε την άδεια «Κοντινές συσκευές» για το OpenCode στις Ρυθμίσεις και δοκιμάστε ξανά.</string>
+    <string name="server_local_network_denied">Το Nuralix Agent δεν έχει άδεια πρόσβασης σε συσκευές του τοπικού δικτύου σας. Ενεργοποιήστε την άδεια «Κοντινές συσκευές» για το Nuralix Agent στις Ρυθμίσεις και δοκιμάστε ξανά.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Συνεδρία χωρίς τίτλο</string>

@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Susiejimas</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Prijunkite kitą įrenginį prie šio kompiuterio OpenCode serverio.</string>
     <string name="settings_onboarding_desktop_pair_device">Susieti įrenginį</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Nuskaitykite kodą OpenCode programa kitame įrenginyje arba nukopijuokite nuorodą.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Nuskaitykite kodą Nuralix Agent programa kitame įrenginyje arba nukopijuokite nuorodą.</string>
     <string name="settings_onboarding_desktop_copy_link">Nukopijuoti nuorodą</string>
     <string name="settings_onboarding_desktop_pair_expires">Galioja dar 4:52 · Naujas kodas</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Nauja</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nbet kur.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode bet kur.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nbet kur.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent bet kur.</string>
     <string name="settings_onboarding_subhead">Pradėkite užduotis, atsakykite į klausimus ir peržiūrėkite pakeitimus nebūdami prie kompiuterio.</string>
     <string name="settings_onboarding_instruction">Kompiuteryje atidarykite OpenCode ir eikite į Nustatymai → Susiejimas.</string>
 

@@ -55,7 +55,7 @@
     <string name="server_error_archiving_unsupported">Server ini tidak mendukung pengarsipan. Perbarui OpenCode di komputer Anda.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode tidak diizinkan mengakses perangkat di jaringan lokal Anda. Aktifkan Perangkat di sekitar untuk OpenCode di Pengaturan, lalu coba lagi.</string>
+    <string name="server_local_network_denied">Nuralix Agent tidak diizinkan mengakses perangkat di jaringan lokal Anda. Aktifkan Perangkat di sekitar untuk Nuralix Agent di Pengaturan, lalu coba lagi.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Sesi tanpa judul</string>

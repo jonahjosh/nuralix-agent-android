@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Ghép cặp với %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode sẽ thử %1$s và chuyển sang địa chỉ phản hồi đầu tiên.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode sẽ ghép cặp với %1$s và chuyển sang đó.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode sẽ thử %1$s và %2$s rồi chuyển sang địa chỉ phản hồi đầu tiên.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode sẽ thử %1$s và %2$s rồi chuyển sang địa chỉ phản hồi đầu tiên.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent sẽ thử %1$s và chuyển sang địa chỉ phản hồi đầu tiên.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent sẽ ghép cặp với %1$s và chuyển sang đó.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent sẽ thử %1$s và %2$s rồi chuyển sang địa chỉ phản hồi đầu tiên.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent sẽ thử %1$s và %2$s rồi chuyển sang địa chỉ phản hồi đầu tiên.</string>
     <string name="app_pairing_confirm_replaces">%1$s Thông tin đăng nhập đã lưu cho %2$s có thể bị thay thế.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -19,7 +19,7 @@
         </intent>
     </queries>
     <application>
-        <service android:name="ai.opencode.feature.composer.DictationRecordingService"
+        <service android:name="ai.nuralix.agent.feature.composer.DictationRecordingService"
             android:exported="false" android:foregroundServiceType="microphone" />
     </application>
 </manifest>

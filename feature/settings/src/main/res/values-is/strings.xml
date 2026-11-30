@@ -54,7 +54,7 @@
     <string name="settings_notifications_level_all">Allt</string>
     <string name="settings_notifications_level_attention">Aðeins þegar mín er þörf</string>
     <string name="settings_notifications_off_footer">Fáðu tilkynningu þegar setu lýkur, hún spyr spurningar eða þarf heimild.</string>
-    <string name="settings_notifications_blocked_footer">Slökkt er á tilkynningum fyrir OpenCode í stillingum Android.</string>
+    <string name="settings_notifications_blocked_footer">Slökkt er á tilkynningum fyrir Nuralix Agent í stillingum Android.</string>
     <string name="settings_notifications_unsupported_footer">Þessi netþjónn styður ekki tilkynningar. Uppfærðu OpenCode á tölvunni þinni.</string>
     <string name="settings_notifications_open_android_settings">Opna Android-stillingar</string>
 
@@ -78,9 +78,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">Verkúthlutari</string>
     <string name="settings_delegator_other_server_note">„%1$s“ er á öðrum netþjóni. Veldu úr þessum netþjóni eða skiptu um netþjón.</string>
-    <string name="settings_delegator_mode_footer">Innbyggði valkosturinn notar OpenAI án setu. OpenCode-seta vinnur í setu á netþjóninum þínum.</string>
+    <string name="settings_delegator_mode_footer">Innbyggði valkosturinn notar OpenAI án setu. Nuralix Agent-seta vinnur í setu á netþjóninum þínum.</string>
     <string name="settings_delegator_built_in">Innbyggt</string>
-    <string name="settings_delegator_opencode_session">OpenCode-seta</string>
+    <string name="settings_delegator_opencode_session">Nuralix Agent-seta</string>
     <string name="settings_delegator_target_header">Markseta</string>
     <string name="settings_delegator_target_footer">Sjálfvirkt notar „Voice“-setu á þessum netþjóni. Seta á skjánum notar setuna sem þú ert að skoða.</string>
     <string name="settings_delegator_automatic">Sjálfvirkt</string>

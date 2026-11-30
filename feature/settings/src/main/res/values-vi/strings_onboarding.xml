@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Ghép cặp</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Kết nối thiết bị khác với máy chủ OpenCode trên máy này.</string>
     <string name="settings_onboarding_desktop_pair_device">Ghép cặp thiết bị</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Quét mã bằng ứng dụng OpenCode trên thiết bị khác hoặc sao chép liên kết.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Quét mã bằng ứng dụng Nuralix Agent trên thiết bị khác hoặc sao chép liên kết.</string>
     <string name="settings_onboarding_desktop_copy_link">Sao chép liên kết</string>
     <string name="settings_onboarding_desktop_pair_expires">Hết hạn sau 4:52 · Mã mới</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Mới</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nở mọi nơi.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode ở mọi nơi.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nở mọi nơi.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent ở mọi nơi.</string>
     <string name="settings_onboarding_subhead">Bắt đầu nhiệm vụ, trả lời câu hỏi và xem lại thay đổi ngay cả khi không ngồi ở bàn.</string>
     <string name="settings_onboarding_instruction">Trên máy tính, mở OpenCode rồi vào Cài đặt → Ghép cặp.</string>
 

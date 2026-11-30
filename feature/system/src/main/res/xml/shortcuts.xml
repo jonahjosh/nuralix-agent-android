@@ -12,18 +12,18 @@
         android:shortcutLongLabel="@string/system_new_session"
         android:shortcutShortLabel="@string/system_new_session">
         <intent
-            android:action="ai.opencode.mobilecode.SYSTEM_ACTION"
-            android:targetClass="ai.opencode.feature.system.intents.SystemActionActivity"
-            android:targetPackage="ai.opencode.mobilecode">
-            <extra android:name="quickAction" android:value="ai.opencode.mobilecode.new-session" />
+            android:action="ai.nuralix.agent.mobilecode.SYSTEM_ACTION"
+            android:targetClass="ai.nuralix.agent.feature.system.intents.SystemActionActivity"
+            android:targetPackage="ai.nuralix.agent">
+            <extra android:name="quickAction" android:value="ai.nuralix.agent.mobilecode.new-session" />
         </intent>
     </shortcut>
 
-    <!-- Ask OpenCode (“Ask OpenCode”, “Send a message to OpenCode”, “Tell OpenCode”). -->
+    <!-- Ask Nuralix Agent (“Ask Nuralix Agent”, “Send a message to Nuralix Agent”, “Tell Nuralix Agent”). -->
     <capability android:name="actions.intent.CREATE_MESSAGE">
         <intent
-            android:targetClass="ai.opencode.feature.system.intents.AskOpenCodeActivity"
-            android:targetPackage="ai.opencode.mobilecode">
+            android:targetClass="ai.nuralix.agent.feature.system.intents.AskOpenCodeActivity"
+            android:targetPackage="ai.nuralix.agent">
             <parameter android:name="message.text" android:key="android.intent.extra.TEXT" />
         </intent>
     </capability>
@@ -31,20 +31,20 @@
     <!-- Start Voice Call, Background Call, New Session, Open Session (by feature name). -->
     <capability android:name="actions.intent.OPEN_APP_FEATURE">
         <intent
-            android:action="ai.opencode.mobilecode.SYSTEM_ACTION"
-            android:targetClass="ai.opencode.feature.system.intents.AppActionActivity"
-            android:targetPackage="ai.opencode.mobilecode">
+            android:action="ai.nuralix.agent.mobilecode.SYSTEM_ACTION"
+            android:targetClass="ai.nuralix.agent.feature.system.intents.AppActionActivity"
+            android:targetPackage="ai.nuralix.agent">
             <parameter android:name="feature" android:key="appFeature" />
         </intent>
     </capability>
 
     <!-- The share sheet's suggestions: sessions published as sharing shortcuts (ShareSuggestion). -->
-    <share-target android:targetClass="ai.opencode.feature.system.share.ShareActivity">
+    <share-target android:targetClass="ai.nuralix.agent.feature.system.share.ShareActivity">
         <data android:mimeType="text/*" />
         <data android:mimeType="image/*" />
         <data android:mimeType="video/*" />
         <data android:mimeType="audio/*" />
         <data android:mimeType="application/*" />
-        <category android:name="ai.opencode.mobilecode.category.SHARE_SESSION" />
+        <category android:name="ai.nuralix.agent.mobilecode.category.SHARE_SESSION" />
     </share-target>
 </shortcuts>

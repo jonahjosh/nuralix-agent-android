@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Spárovať s %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode vyskúša %1$s a prepne na prvú adresu, ktorá odpovie.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode sa spáruje s %1$s a prepne na tento server.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode vyskúša %1$s a %2$s a prepne na prvú adresu, ktorá odpovie.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode vyskúša %1$s a %2$s a prepne na prvú adresu, ktorá odpovie.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent vyskúša %1$s a prepne na prvú adresu, ktorá odpovie.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent sa spáruje s %1$s a prepne na tento server.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent vyskúša %1$s a %2$s a prepne na prvú adresu, ktorá odpovie.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent vyskúša %1$s a %2$s a prepne na prvú adresu, ktorá odpovie.</string>
     <string name="app_pairing_confirm_replaces">%1$s Uložené prihlasovacie údaje pre %2$s sa môžu nahradiť.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

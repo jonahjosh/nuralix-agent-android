@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Paring</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Knýt annað tól at OpenCode-ambætaranum á hesi telduni.</string>
     <string name="settings_onboarding_desktop_pair_device">Para eitt tól</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skanna kotuna við OpenCode-forritinum á einum øðrum tóli, ella avrita leinkjuna.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Skanna kotuna við Nuralix Agent-forritinum á einum øðrum tóli, ella avrita leinkjuna.</string>
     <string name="settings_onboarding_desktop_copy_link">Avrita leinkju</string>
     <string name="settings_onboarding_desktop_pair_expires">Gongur út um 4:52 · Nýggj kota</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Nýtt</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nallastaðni.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode allastaðni.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nallastaðni.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent allastaðni.</string>
     <string name="settings_onboarding_subhead">Byrja uppgávur, svara spurningum og kanna broytingar, tá tú ikki ert við skriviborðið.</string>
     <string name="settings_onboarding_instruction">Opna OpenCode á telduni og far til Innstillingar → Paring.</string>
 

@@ -1,46 +1,59 @@
-# OpenCode for Android
+# Nuralix Agent for Android
 
-The OpenCode app for Android, in Kotlin with Jetpack Compose and Material 3
-Expressive. The iOS app is the spec: same features, flows, copy and server contract, with
-Android-native visuals. Contributor and agent rules are in [AGENTS.md](AGENTS.md); parity with
-iOS is tracked file by file in [docs/parity](docs/parity/README.md).
+Nuralix Agent is the Android client for an OpenCode server. It keeps the upstream app's
+sessions, voice calls, notifications, sharing and pairing flows, and it runs on Android 10
+(API 29) and newer.
 
-## Contributing
+This repository is a fork of [anomalyco/opencode-android](https://github.com/anomalyco/opencode-android).
+The server protocol, HTTP/SSE routes, pairing links and JSON payloads are unchanged: pair it with
+the same OpenCode server you already use.
 
-We don't accept pull requests from outside contributors. Open an
-[issue](https://github.com/anomalyco/opencode-android/issues) instead: our agent triages every
-issue automatically and the team picks up the work.
+## Install
 
-## Try it on Android
+Builds are produced by GitHub Actions, not from a local Android SDK:
 
-**From Google Play (Anomaly team):** open
-https://play.google.com/apps/internaltest/4698009188042349382 with your @anoma.ly Google
-account, tap **Become a tester**, then install OpenCode from Play. Every release (a `v*` GitHub
-Release) arrives as a Play update. Details in [docs/releasing.md](docs/releasing.md).
+- **Rolling build:** every push to `main` uploads a debug APK and a universal release APK
+  (`Nuralix-Agent-Android-universal.apk`) to the workflow run's **Artifacts**.
+- **Pre-release:** successful `main` builds also publish the universal APK on the
+  [`nuralix-latest`](../../releases/tag/nuralix-latest) pre-release.
+- To build on demand, open **Actions → Build APK → Run workflow**.
 
-**Sideload instead:** every push to `dev` builds a debug APK and publishes it as the rolling
-[`dev-latest` pre-release](https://github.com/anomalyco/opencode-android/releases/tag/dev-latest).
-It runs on Android 13 or newer.
+The release APK is signed with the CI debug key so it can be installed directly. Android may
+ask you to allow installs from your browser or file manager the first time.
 
-1. On your phone, open
-   [opencode-android.apk](https://github.com/anomalyco/opencode-android/releases/download/dev-latest/opencode-android.apk).
-2. Open the downloaded file. Android asks to allow installing apps from your browser: tap
-   **Settings**, turn on **Allow from this source**, then go back and tap **Install**.
-3. Open **OpenCode** and pair with your computer: run `opencode pair --remote` there (works from
-   any network) or type `/pair` in OpenCode, then scan the code. **Enter a Server Manually**
-   works too.
+## Pair with your computer
 
-The version (Settings, at the bottom) ends with the commit it was built from (for example `0.1.0-6be3053`).
-Builds are debug-signed for now, so if Android says the app isn't installed when updating,
-uninstall the previous build first.
+1. On your computer, run `opencode pair --remote` in a terminal (works from any network), or
+   type `/pair` in OpenCode and open **Settings → Pairing**.
+2. On the phone, open **Nuralix Agent**, scan the QR code, or paste the pairing link.
+3. **Enter a Server Manually** works too if you already know the server address and password.
 
-To install from a computer instead: `adb install -r opencode-android.apk`.
+Pairing links and the `opencode://` / `opencode-ios://` schemes are unchanged, so existing
+servers and QR codes keep working.
 
-## Build
+## Build locally
+
+Local builds are optional; CI is the source of truth.
 
 ```sh
-scripts/check.sh                 # assemble, lint and unit tests for every module (what CI runs)
+scripts/check.sh                 # assemble, lint and unit tests for every module
 ./gradlew :app:assembleDebug     # app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Needs JDK 17 and the Android SDK with platform 37.
+Needs JDK 17 and an Android SDK with platform 37.
+
+## Upstream
+
+`upstream-sync.yml` checks `anomalyco/opencode-android` weekly and opens an issue when `dev` has
+newer commits. See [docs/upstream.md](docs/upstream.md) for the manual merge and conflict notes.
+
+## Brand assets
+
+The launcher icon, in-app mark, wordmark and notification icon in this repository are
+placeholders. Replace the files listed in [docs/branding.md](docs/branding.md) when the final
+Nuralix artwork is ready.
+
+## Attribution
+
+The app is derived from OpenCode Android by Anomaly. Upstream copyright and licence notices
+remain in the source files and documentation.

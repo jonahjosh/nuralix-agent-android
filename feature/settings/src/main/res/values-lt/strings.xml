@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Viskas</string>
     <string name="settings_notifications_level_attention">Tik kai manęs reikia</string>
     <string name="settings_notifications_off_footer">Gaukite pranešimą, kai seansas baigia darbą, užduoda klausimą arba jam reikia leidimo.</string>
-    <string name="settings_notifications_blocked_footer">OpenCode pranešimai išjungti Android nustatymuose.</string>
+    <string name="settings_notifications_blocked_footer">Nuralix Agent pranešimai išjungti Android nustatymuose.</string>
     <string name="settings_notifications_unsupported_footer">Šis serveris nepalaiko pranešimų. Atnaujinkite OpenCode savo kompiuteryje.</string>
     <string name="settings_notifications_open_android_settings">Atidaryti Android nustatymus</string>
 
@@ -80,9 +80,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">Deleguotojas</string>
     <string name="settings_delegator_other_server_note">„%1$s“ yra kitame serveryje. Pasirinkite šiame serveryje esantį arba perjunkite serverį.</string>
-    <string name="settings_delegator_mode_footer">Integruotas veikia per OpenAI, be seanso. OpenCode seansas veikia jūsų serverio seanse.</string>
+    <string name="settings_delegator_mode_footer">Integruotas veikia per OpenAI, be seanso. Nuralix Agent seansas veikia jūsų serverio seanse.</string>
     <string name="settings_delegator_built_in">Integruotas</string>
-    <string name="settings_delegator_opencode_session">OpenCode seansas</string>
+    <string name="settings_delegator_opencode_session">Nuralix Agent seansas</string>
     <string name="settings_delegator_target_header">Tikslinis seansas</string>
     <string name="settings_delegator_target_footer">Pasirinkus „Automatiškai“, naudojamas šio serverio seansas „Voice“. Pasirinkus „Peržiūrimas seansas“, naudojamas ekrane rodomas seansas.</string>
     <string name="settings_delegator_automatic">Automatiškai</string>

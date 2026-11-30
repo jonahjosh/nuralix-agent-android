@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Eşleştirme</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Başka bir cihazı bu bilgisayarın OpenCode sunucusuna bağlayın.</string>
     <string name="settings_onboarding_desktop_pair_device">Cihaz eşleştir</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Kodu başka bir cihazdaki OpenCode uygulamasıyla tarayın veya bağlantıyı kopyalayın.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Kodu başka bir cihazdaki Nuralix Agent uygulamasıyla tarayın veya bağlantıyı kopyalayın.</string>
     <string name="settings_onboarding_desktop_copy_link">Bağlantıyı kopyala</string>
     <string name="settings_onboarding_desktop_pair_expires">4:52 sonra geçersiz · Yeni kod</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Yeni</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nher yerde.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode her yerde.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nher yerde.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent her yerde.</string>
     <string name="settings_onboarding_subhead">Masanızdan uzaktayken görev başlatın, soruları yanıtlayın ve değişiklikleri inceleyin.</string>
     <string name="settings_onboarding_instruction">Bilgisayarınızda OpenCode\'u açıp Ayarlar → Eşleştirme bölümüne gidin.</string>
 

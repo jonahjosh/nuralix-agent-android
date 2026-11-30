@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Párosítja ezzel: %1$s?</string>
-    <string name="app_pairing_confirm_try_one">Az OpenCode kipróbálja ezt: %1$s, és az első válaszoló címre vált.</string>
-    <string name="app_pairing_confirm_pair_one">Az OpenCode párosít ezzel: %1$s, majd átvált rá.</string>
-    <string name="app_pairing_confirm_try_two">Az OpenCode kipróbálja ezeket: %1$s és %2$s, és az első válaszolóra vált.</string>
-    <string name="app_pairing_confirm_try_many">Az OpenCode kipróbálja ezeket: %1$s és %2$s, és az első válaszolóra vált.</string>
+    <string name="app_pairing_confirm_try_one">Az Nuralix Agent kipróbálja ezt: %1$s, és az első válaszoló címre vált.</string>
+    <string name="app_pairing_confirm_pair_one">Az Nuralix Agent párosít ezzel: %1$s, majd átvált rá.</string>
+    <string name="app_pairing_confirm_try_two">Az Nuralix Agent kipróbálja ezeket: %1$s és %2$s, és az első válaszolóra vált.</string>
+    <string name="app_pairing_confirm_try_many">Az Nuralix Agent kipróbálja ezeket: %1$s és %2$s, és az első válaszolóra vált.</string>
     <string name="app_pairing_confirm_replaces">%1$s A(z) %2$s mentett hitelesítési adatai felülíródhatnak.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -73,7 +73,7 @@
     <string name="server_error_archiving_unsupported">Šis serveris nepalaiko archyvavimo. Atnaujinkite OpenCode savo kompiuteryje.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode neleidžiama pasiekti vietinio tinklo įrenginių. Nustatymuose suteikite OpenCode leidimą pasiekti netoliese esančius įrenginius ir bandykite dar kartą.</string>
+    <string name="server_local_network_denied">Nuralix Agent neleidžiama pasiekti vietinio tinklo įrenginių. Nustatymuose suteikite Nuralix Agent leidimą pasiekti netoliese esančius įrenginius ir bandykite dar kartą.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Seansas be pavadinimo</string>

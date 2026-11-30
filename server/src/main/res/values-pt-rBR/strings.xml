@@ -67,7 +67,7 @@
     <string name="server_error_archiving_unsupported">Este servidor não permite arquivar sessões. Atualize o OpenCode no seu computador.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">O OpenCode não tem permissão para acessar dispositivos na sua rede local. Ative Dispositivos próximos para o OpenCode nas Configurações e tente novamente.</string>
+    <string name="server_local_network_denied">O Nuralix Agent não tem permissão para acessar dispositivos na sua rede local. Ative Dispositivos próximos para o Nuralix Agent nas Configurações e tente novamente.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Sessão sem título</string>

@@ -53,7 +53,7 @@
     <string name="settings_notifications_level_all">すべて</string>
     <string name="settings_notifications_level_attention">対応が必要なときのみ</string>
     <string name="settings_notifications_off_footer">セッションが完了したときや、質問・許可が必要なときに通知を受け取ります。</string>
-    <string name="settings_notifications_blocked_footer">Androidの設定でOpenCodeの通知がオフになっています。</string>
+    <string name="settings_notifications_blocked_footer">Androidの設定でNuralix Agentの通知がオフになっています。</string>
     <string name="settings_notifications_unsupported_footer">このサーバーは通知に対応していません。コンピューターのOpenCodeを更新してください。</string>
     <string name="settings_notifications_open_android_settings">Androidの設定を開く</string>
 
@@ -77,9 +77,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">デリゲーター</string>
     <string name="settings_delegator_other_server_note">「%1$s」は別のサーバーにあります。このサーバーから選ぶか、サーバーを切り替えてください。</string>
-    <string name="settings_delegator_mode_footer">内蔵機能はセッションを使わずOpenAIで動作します。OpenCodeセッションはサーバー上のセッションで動作します。</string>
+    <string name="settings_delegator_mode_footer">内蔵機能はセッションを使わずOpenAIで動作します。Nuralix Agentセッションはサーバー上のセッションで動作します。</string>
     <string name="settings_delegator_built_in">内蔵</string>
-    <string name="settings_delegator_opencode_session">OpenCodeセッション</string>
+    <string name="settings_delegator_opencode_session">Nuralix Agentセッション</string>
     <string name="settings_delegator_target_header">対象セッション</string>
     <string name="settings_delegator_target_footer">「自動」ではこのサーバーの「Voice」セッションを使います。「表示中のセッション」では画面上のセッションを使います。</string>
     <string name="settings_delegator_automatic">自動</string>

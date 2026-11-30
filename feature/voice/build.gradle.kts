@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "ai.opencode.feature.voice"
+    namespace = "ai.nuralix.agent.feature.voice"
 }
 
 // The graph is acyclic: media, voice, system < transcript, composer, settings < session < drawer <

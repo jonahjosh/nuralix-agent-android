@@ -16,7 +16,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "opencode-android"
+rootProject.name = "nuralix-agent-android"
 
 include(
     ":app",

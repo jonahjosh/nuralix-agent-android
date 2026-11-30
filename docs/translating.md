@@ -104,7 +104,7 @@ Counts use `<plurals>`. English has `one` and `other`; give each language the fo
 - Put it in the module's `strings.xml`, never in a Kotlin literal.
 - In a composable read it with `stringResource` / `pluralStringResource`. Anywhere else (reducers,
   models, enums, errors) use `localized(R.string.x)` / `localizedPlural(R.plurals.x, count, count)`
-  from `ai.opencode.core.strings`.
+  from `ai.nuralix.agent.core.strings`.
 - Call `localized` inside a function or a `get()`, never in a `const val`, a top-level `val` or an
   enum constructor argument: those run once and keep the language the app started in.
 - One resource per sentence. Don't build a sentence from translated pieces, and don't compare,

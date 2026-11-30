@@ -55,7 +55,7 @@
     <string name="settings_notifications_level_all">Todo</string>
     <string name="settings_notifications_level_attention">Solo cuando me necesite</string>
     <string name="settings_notifications_off_footer">Recibe una notificación cuando una sesión termine, haga una pregunta o necesite permiso.</string>
-    <string name="settings_notifications_blocked_footer">Las notificaciones de OpenCode están desactivadas en los ajustes de Android.</string>
+    <string name="settings_notifications_blocked_footer">Las notificaciones de Nuralix Agent están desactivadas en los ajustes de Android.</string>
     <string name="settings_notifications_unsupported_footer">Este servidor no admite notificaciones. Actualiza OpenCode en tu equipo.</string>
     <string name="settings_notifications_open_android_settings">Abrir ajustes de Android</string>
 
@@ -79,9 +79,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">Delegador</string>
     <string name="settings_delegator_other_server_note">«%1$s» está en otro servidor. Elige uno de este servidor o cambia de servidor.</string>
-    <string name="settings_delegator_mode_footer">El modo integrado usa OpenAI, sin sesión. El modo Sesión de OpenCode usa una sesión en tu servidor.</string>
+    <string name="settings_delegator_mode_footer">El modo integrado usa OpenAI, sin sesión. El modo Sesión de Nuralix Agent usa una sesión en tu servidor.</string>
     <string name="settings_delegator_built_in">Integrado</string>
-    <string name="settings_delegator_opencode_session">Sesión de OpenCode</string>
+    <string name="settings_delegator_opencode_session">Sesión de Nuralix Agent</string>
     <string name="settings_delegator_target_header">Sesión de destino</string>
     <string name="settings_delegator_target_footer">Automático usa una sesión “Voice” en este servidor. Sesión en pantalla usa la que estás viendo.</string>
     <string name="settings_delegator_automatic">Automático</string>

@@ -61,7 +61,7 @@
     <string name="server_error_archiving_unsupported">This server doesn’t support archiving. Update OpenCode on your computer.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode isn’t allowed to reach devices on your local network. Turn on Nearby devices for OpenCode in Settings, then try again.</string>
+    <string name="server_local_network_denied">Nuralix Agent isn’t allowed to reach devices on your local network. Turn on Nearby devices for Nuralix Agent in Settings, then try again.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Untitled session</string>

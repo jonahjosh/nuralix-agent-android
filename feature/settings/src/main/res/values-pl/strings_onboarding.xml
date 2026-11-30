@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Parowanie</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Połącz inne urządzenie z serwerem OpenCode na tym komputerze.</string>
     <string name="settings_onboarding_desktop_pair_device">Sparuj urządzenie</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Zeskanuj kod aplikacją OpenCode na innym urządzeniu lub skopiuj link.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Zeskanuj kod aplikacją Nuralix Agent na innym urządzeniu lub skopiuj link.</string>
     <string name="settings_onboarding_desktop_copy_link">Skopiuj link</string>
     <string name="settings_onboarding_desktop_pair_expires">Wygasa za 4:52 · Nowy kod</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Nowość</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nwszędzie.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode wszędzie.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nwszędzie.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent wszędzie.</string>
     <string name="settings_onboarding_subhead">Zlecaj zadania, odpowiadaj na pytania i przeglądaj zmiany z dala od biurka.</string>
     <string name="settings_onboarding_instruction">Na komputerze otwórz OpenCode i przejdź do Ustawienia → Parowanie.</string>
 

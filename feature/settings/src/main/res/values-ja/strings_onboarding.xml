@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">ペアリング</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">このパソコンのOpenCodeサーバーに別のデバイスを接続します。</string>
     <string name="settings_onboarding_desktop_pair_device">デバイスをペアリング</string>
-    <string name="settings_onboarding_desktop_pair_device_message">別のデバイスのOpenCodeアプリでコードをスキャンするか、リンクをコピーしてください。</string>
+    <string name="settings_onboarding_desktop_pair_device_message">別のデバイスのNuralix Agentアプリでコードをスキャンするか、リンクをコピーしてください。</string>
     <string name="settings_onboarding_desktop_copy_link">リンクをコピー</string>
     <string name="settings_onboarding_desktop_pair_expires">有効期限まで4:52 · 新しいコード</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">新着</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCodeを\nどこでも。</string>
-    <string name="settings_onboarding_headline_spoken">OpenCodeをどこでも。</string>
+    <string name="settings_onboarding_headline">Nuralix Agentを\nどこでも。</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agentをどこでも。</string>
     <string name="settings_onboarding_subhead">デスクを離れていても、タスクの開始、質問への回答、変更のレビューができます。</string>
     <string name="settings_onboarding_instruction">パソコンでOpenCodeを開き、設定 → ペアリングに進んでください。</string>
 

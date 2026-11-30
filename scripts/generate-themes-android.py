@@ -10,7 +10,7 @@ exact same colours. Run it again whenever iOS regenerates its themes:
     python3 scripts/generate-themes-android.py [path/to/ThemePalette+Generated.swift]
 
 Default input: ../opencode-ios/OpenCode/Core/Theme/ThemePalette+Generated.swift
-Output: core/src/main/kotlin/ai/opencode/core/ui/ThemePaletteGenerated.kt
+Output: core/src/main/kotlin/ai/nuralix/agent/core/ui/ThemePaletteGenerated.kt
 Python 3 standard library only.
 """
 
@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_INPUT = ROOT.parent / "opencode-ios/OpenCode/Core/Theme/ThemePalette+Generated.swift"
-OUTPUT = ROOT / "core/src/main/kotlin/ai/opencode/core/ui/ThemePaletteGenerated.kt"
+OUTPUT = ROOT / "core/src/main/kotlin/ai/nuralix/agent/core/ui/ThemePaletteGenerated.kt"
 
 DEFINITION = re.compile(r"static let (\w+) = ThemeDefinition\(\s*id: \.(\w+),\s*title: \"([^\"]+)\",(.*?)\n  \)\n", re.S)
 VARIANT = re.compile(r"(light|dark): ThemeVariant\((.*?)\n    \)", re.S)
@@ -52,7 +52,7 @@ def main() -> None:
         "// scripts/generate-themes.ts). Do not edit by hand; rerun the script.",
         "@file:Suppress(\"ktlint\")",
         "",
-        "package ai.opencode.core.ui",
+        "package ai.nuralix.agent.core.ui",
         "",
         "/** The curated themes' resolved light and dark palettes, ported value for value from iOS. */",
         "internal object GeneratedThemePalettes {",

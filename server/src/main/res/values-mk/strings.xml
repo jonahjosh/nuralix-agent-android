@@ -61,7 +61,7 @@
     <string name="server_error_archiving_unsupported">Овој сервер не поддржува архивирање. Ажурирај OpenCode на твојот компјутер.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode нема дозвола за пристап до уреди на локалната мрежа. Во Поставки, вклучи „Уреди во близина“ за OpenCode, па обиди се повторно.</string>
+    <string name="server_local_network_denied">Nuralix Agent нема дозвола за пристап до уреди на локалната мрежа. Во Поставки, вклучи „Уреди во близина“ за Nuralix Agent, па обиди се повторно.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Сесија без наслов</string>

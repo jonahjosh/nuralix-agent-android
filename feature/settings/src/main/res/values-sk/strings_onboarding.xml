@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Párovanie</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Pripojte ďalšie zariadenie k serveru OpenCode na tomto počítači.</string>
     <string name="settings_onboarding_desktop_pair_device">Spárovať zariadenie</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Naskenujte kód aplikáciou OpenCode na inom zariadení alebo skopírujte odkaz.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Naskenujte kód aplikáciou Nuralix Agent na inom zariadení alebo skopírujte odkaz.</string>
     <string name="settings_onboarding_desktop_copy_link">Kopírovať odkaz</string>
     <string name="settings_onboarding_desktop_pair_expires">Platí ešte 4:52 · Nový kód</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Nové</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nkdekoľvek.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode kdekoľvek.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nkdekoľvek.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent kdekoľvek.</string>
     <string name="settings_onboarding_subhead">Zadávajte úlohy, odpovedajte na otázky a kontrolujte zmeny aj mimo pracovného stola.</string>
     <string name="settings_onboarding_instruction">Na počítači otvorte OpenCode a prejdite na Nastavenia → Párovanie.</string>
 

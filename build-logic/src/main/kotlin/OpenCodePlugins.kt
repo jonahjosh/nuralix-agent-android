@@ -73,7 +73,7 @@ class OpenCodeLibraryPlugin : Plugin<Project> {
         pluginManager.apply("org.jetbrains.kotlin.plugin.serialization")
         extensions.configure<LibraryExtension> {
             configureCommon()
-            namespace = "ai.opencode." + path.removePrefix(":").replace(":", ".").replace("-", "")
+            namespace = "ai.nuralix.agent." + path.removePrefix(":").replace(":", ".").replace("-", "")
         }
         configureKotlin()
         addCommonDependencies()

@@ -17,7 +17,7 @@ List file format, one icon per line (`#` starts a comment):
 
 Find names at https://fonts.google.com/icons?icon.style=Rounded. To add an icon for an SF
 Symbol: add its line here, run the script, then add the `SFSymbol` entry in
-`core/src/main/kotlin/ai/opencode/core/ui/SFSymbol.kt` and its row in docs/parity/core-ui.md.
+`core/src/main/kotlin/ai/nuralix/agent/core/ui/SFSymbol.kt` and its row in docs/parity/core-ui.md.
 """
 
 import re

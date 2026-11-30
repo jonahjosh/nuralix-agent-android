@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Всё</string>
     <string name="settings_notifications_level_attention">Только когда требуется внимание</string>
     <string name="settings_notifications_off_footer">Получайте уведомления, когда сессия завершится, задаст вопрос или запросит разрешение.</string>
-    <string name="settings_notifications_blocked_footer">Уведомления для OpenCode отключены в настройках Android.</string>
+    <string name="settings_notifications_blocked_footer">Уведомления для Nuralix Agent отключены в настройках Android.</string>
     <string name="settings_notifications_unsupported_footer">Этот сервер не поддерживает уведомления. Обновите OpenCode на компьютере.</string>
     <string name="settings_notifications_open_android_settings">Открыть настройки Android</string>
 
@@ -80,9 +80,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">Делегатор</string>
     <string name="settings_delegator_other_server_note">«%1$s» находится на другом сервере. Выберите вариант на этом сервере или смените сервер.</string>
-    <string name="settings_delegator_mode_footer">Встроенный режим работает через OpenAI без сессии. Режим «Сессия OpenCode» работает в сессии на вашем сервере.</string>
+    <string name="settings_delegator_mode_footer">Встроенный режим работает через OpenAI без сессии. Режим «Сессия Nuralix Agent» работает в сессии на вашем сервере.</string>
     <string name="settings_delegator_built_in">Встроенный</string>
-    <string name="settings_delegator_opencode_session">Сессия OpenCode</string>
+    <string name="settings_delegator_opencode_session">Сессия Nuralix Agent</string>
     <string name="settings_delegator_target_header">Целевая сессия</string>
     <string name="settings_delegator_target_footer">В режиме «Автоматически» используется сессия «Voice» на этом сервере. В режиме «Открытая сессия» — сессия на экране.</string>
     <string name="settings_delegator_automatic">Автоматически</string>

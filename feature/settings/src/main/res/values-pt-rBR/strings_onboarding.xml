@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Emparelhamento</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Conecte outro dispositivo ao servidor OpenCode deste computador.</string>
     <string name="settings_onboarding_desktop_pair_device">Emparelhar dispositivo</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Escaneie o código com o app OpenCode em outro dispositivo ou copie o link.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Escaneie o código com o app Nuralix Agent em outro dispositivo ou copie o link.</string>
     <string name="settings_onboarding_desktop_copy_link">Copiar link</string>
     <string name="settings_onboarding_desktop_pair_expires">Expira em 4:52 · Novo código</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Novo</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nem qualquer lugar.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode em qualquer lugar.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nem qualquer lugar.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent em qualquer lugar.</string>
     <string name="settings_onboarding_subhead">Inicie tarefas, responda a perguntas e revise alterações longe do computador.</string>
     <string name="settings_onboarding_instruction">No computador, abra o OpenCode e vá em Configurações → Emparelhamento.</string>
 

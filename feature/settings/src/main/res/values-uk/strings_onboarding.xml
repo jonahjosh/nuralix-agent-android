@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Сполучення</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Підключіть інший пристрій до сервера OpenCode на цьому комп’ютері.</string>
     <string name="settings_onboarding_desktop_pair_device">Сполучити пристрій</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Відскануйте код у застосунку OpenCode на іншому пристрої або скопіюйте посилання.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Відскануйте код у застосунку Nuralix Agent на іншому пристрої або скопіюйте посилання.</string>
     <string name="settings_onboarding_desktop_copy_link">Копіювати посилання</string>
     <string name="settings_onboarding_desktop_pair_expires">Діє ще 4:52 · Новий код</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Нове</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nбудь-де.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode будь-де.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nбудь-де.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent будь-де.</string>
     <string name="settings_onboarding_subhead">Запускайте завдання, відповідайте на запитання й переглядайте зміни не за робочим столом.</string>
     <string name="settings_onboarding_instruction">На комп’ютері відкрийте OpenCode та перейдіть у Налаштування → Сполучення.</string>
 

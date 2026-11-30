@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Pasangkan dengan %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode akan mencoba %1$s dan beralih ke alamat pertama yang merespons.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode akan dipasangkan dengan %1$s lalu beralih ke sana.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode akan mencoba %1$s dan %2$s lalu beralih ke alamat pertama yang merespons.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode akan mencoba %1$s, dan %2$s lalu beralih ke alamat pertama yang merespons.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent akan mencoba %1$s dan beralih ke alamat pertama yang merespons.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent akan dipasangkan dengan %1$s lalu beralih ke sana.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent akan mencoba %1$s dan %2$s lalu beralih ke alamat pertama yang merespons.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent akan mencoba %1$s, dan %2$s lalu beralih ke alamat pertama yang merespons.</string>
     <string name="app_pairing_confirm_replaces">%1$s Kredensial tersimpan untuk %2$s mungkin akan diganti.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->
@@ -96,7 +96,7 @@
 
     <!-- Pairing (AppFeaturePairing) -->
     <string name="app_pairing_connected_announcement">Terhubung ke %1$s</string>
-    <string name="app_pairing_invalid_code">Itu bukan kode pemasangan OpenCode. Jalankan opencode pair --remote di komputer Anda, lalu pindai kode QR atau tempel tautan yang ditampilkan.</string>
+    <string name="app_pairing_invalid_code">Itu bukan kode pemasanga OpenCode. Jalankan opencode pair --remote di komputer Anda, lalu pindai kode QR atau tempel tautan yang ditampilkan.</string>
     <string name="app_pairing_unusable_address">Tidak dapat menggunakan “%1$s” dari kode pemasangan ini: alamat tersebut %2$s.</string>
     <string name="app_pairing_loopback">Server itu hanya menerima koneksi di localhost, jadi %1$s ini tidak dapat mengaksesnya. Jalankan opencode pair --remote di komputer Anda agar bisa diakses dari jaringan mana pun.</string>
 

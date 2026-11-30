@@ -56,7 +56,7 @@
     <string name="settings_notifications_level_all">Vse</string>
     <string name="settings_notifications_level_attention">Samo, ko me potrebuje</string>
     <string name="settings_notifications_off_footer">Prejmite obvestilo, ko se seja konča, postavi vprašanje ali potrebuje dovoljenje.</string>
-    <string name="settings_notifications_blocked_footer">Obvestila za OpenCode so v nastavitvah sistema Android izklopljena.</string>
+    <string name="settings_notifications_blocked_footer">Obvestila za Nuralix Agent so v nastavitvah sistema Android izklopljena.</string>
     <string name="settings_notifications_unsupported_footer">Ta strežnik ne podpira obvestil. Posodobite OpenCode na svojem računalniku.</string>
     <string name="settings_notifications_open_android_settings">Odpri nastavitve Androida</string>
 
@@ -80,9 +80,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">Delegator</string>
     <string name="settings_delegator_other_server_note">»%1$s« je na drugem strežniku. Izberi enega na tem strežniku ali zamenjaj strežnik.</string>
-    <string name="settings_delegator_mode_footer">Vgrajeni način uporablja OpenAI brez seje. Seja OpenCode deluje v seji na tvojem strežniku.</string>
+    <string name="settings_delegator_mode_footer">Vgrajeni način uporablja OpenAI brez seje. Seja Nuralix Agent deluje v seji na tvojem strežniku.</string>
     <string name="settings_delegator_built_in">Vgrajeno</string>
-    <string name="settings_delegator_opencode_session">Seja OpenCode</string>
+    <string name="settings_delegator_opencode_session">Seja Nuralix Agent</string>
     <string name="settings_delegator_target_header">Ciljna seja</string>
     <string name="settings_delegator_target_footer">Samodejno uporabi sejo »Voice« na tem strežniku. Prikazana seja uporabi sejo na zaslonu.</string>
     <string name="settings_delegator_automatic">Samodejno</string>

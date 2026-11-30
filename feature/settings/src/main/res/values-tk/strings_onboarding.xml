@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Jübütleşdirilýär</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Başga enjamy bu kompýuteriň OpenCode serwerine birikdiriň.</string>
     <string name="settings_onboarding_desktop_pair_device">Enjamy jübütleşdir</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Başga enjamdaky OpenCode programmasy bilen kody skanirläň ýa-da baglanyşygy göçüriň.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Başga enjamdaky Nuralix Agent programmasy bilen kody skanirläň ýa-da baglanyşygy göçüriň.</string>
     <string name="settings_onboarding_desktop_copy_link">Baglanyşygy göçüriň</string>
     <string name="settings_onboarding_desktop_pair_expires">4:52 soň möhleti gutarýar · Täze kod</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Täze</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nislendik ýerde.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode islendik ýerde.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nislendik ýerde.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent islendik ýerde.</string>
     <string name="settings_onboarding_subhead">Kompýuteriň başynda bolmasaňyz hem wezipeleri başladyň, soraglara jogap beriň we üýtgeşmeleri gözden geçiriň.</string>
     <string name="settings_onboarding_instruction">Kompýuteriňizde OpenCode açyň we Sazlamalar → Jübütleşdirilýär bölümine geçiň.</string>
 

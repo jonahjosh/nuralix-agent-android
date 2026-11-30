@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">កំពុងផ្គូផ្គង</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">ភ្ជាប់ឧបករណ៍មួយទៀតទៅម៉ាស៊ីនមេ OpenCode លើកុំព្យូទ័រនេះ។</string>
     <string name="settings_onboarding_desktop_pair_device">ផ្គូផ្គងឧបករណ៍</string>
-    <string name="settings_onboarding_desktop_pair_device_message">ស្កេនកូដដោយប្រើកម្មវិធី OpenCode លើឧបករណ៍មួយទៀត ឬចម្លងតំណ។</string>
+    <string name="settings_onboarding_desktop_pair_device_message">ស្កេនកូដដោយប្រើកម្មវិធី Nuralix Agent លើឧបករណ៍មួយទៀត ឬចម្លងតំណ។</string>
     <string name="settings_onboarding_desktop_copy_link">ចម្លងតំណ</string>
     <string name="settings_onboarding_desktop_pair_expires">ផុតកំណត់ក្នុង 4:52 · កូដថ្មី</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">ថ្មី</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nគ្រប់ទីកន្លែង។</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode គ្រប់ទីកន្លែង។</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nគ្រប់ទីកន្លែង។</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent គ្រប់ទីកន្លែង។</string>
     <string name="settings_onboarding_subhead">ចាប់ផ្តើមកិច្ចការ ឆ្លើយសំណួរ និងពិនិត្យការផ្លាស់ប្តូរ ទោះនៅឆ្ងាយពីតុធ្វើការក៏ដោយ។</string>
     <string name="settings_onboarding_instruction">លើកុំព្យូទ័ររបស់អ្នក បើក OpenCode រួចចូលទៅ ការកំណត់ → កំពុងផ្គូផ្គង។</string>
 

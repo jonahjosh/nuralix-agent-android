@@ -54,7 +54,7 @@
     <string name="settings_notifications_level_all">Ҳама чиз</string>
     <string name="settings_notifications_level_attention">Танҳо вақте ба ман ниёз дорад</string>
     <string name="settings_notifications_off_footer">Вақте сессия анҷом меёбад, савол медиҳад ё ба иҷозат ниёз дорад, огоҳӣ гиред.</string>
-    <string name="settings_notifications_blocked_footer">Огоҳиҳо барои OpenCode дар танзимоти Android хомӯш карда шудаанд.</string>
+    <string name="settings_notifications_blocked_footer">Огоҳиҳо барои Nuralix Agent дар танзимоти Android хомӯш карда шудаанд.</string>
     <string name="settings_notifications_unsupported_footer">Ин сервер огоҳиҳоро дастгирӣ намекунад. OpenCode-ро дар компютери худ навсозӣ кунед.</string>
     <string name="settings_notifications_open_android_settings">Танзимоти Android-ро кушоед</string>
 
@@ -78,9 +78,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">Супоранда</string>
     <string name="settings_delegator_other_server_note">«%1$s» дар сервери дигар аст. Якеро аз ин сервер интихоб кунед ё серверро иваз кунед.</string>
-    <string name="settings_delegator_mode_footer">Навъи дарунсохт дар OpenAI бе сессия кор мекунад. Сессияи OpenCode дар сессияи сервери шумо кор мекунад.</string>
+    <string name="settings_delegator_mode_footer">Навъи дарунсохт дар OpenAI бе сессия кор мекунад. Сессияи Nuralix Agent дар сессияи сервери шумо кор мекунад.</string>
     <string name="settings_delegator_built_in">Дарунсохт</string>
-    <string name="settings_delegator_opencode_session">Сессияи OpenCode</string>
+    <string name="settings_delegator_opencode_session">Сессияи Nuralix Agent</string>
     <string name="settings_delegator_target_header">Сессияи мақсаднок</string>
     <string name="settings_delegator_target_footer">«Худкор» сессияи «Овоз»-ро дар ин сервер истифода мебарад. «Сессияи намоишшуда» сессияи рӯйи экранро истифода мебарад.</string>
     <string name="settings_delegator_automatic">Худкор</string>

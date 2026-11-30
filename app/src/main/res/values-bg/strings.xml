@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Сдвояване с %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode ще опита %1$s и ще превключи към първия адрес, който отговори.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode ще се сдвои с %1$s и ще превключи към него.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode ще опита %1$s и %2$s и ще превключи към първия адрес, който отговори.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode ще опита %1$s и %2$s и ще превключи към първия адрес, който отговори.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent ще опита %1$s и ще превключи към първия адрес, който отговори.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent ще се сдвои с %1$s и ще превключи към него.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent ще опита %1$s и %2$s и ще превключи към първия адрес, който отговори.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent ще опита %1$s и %2$s и ще превключи към първия адрес, който отговори.</string>
     <string name="app_pairing_confirm_replaces">%1$s Запазените данни за вход за %2$s може да бъдат заменени.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

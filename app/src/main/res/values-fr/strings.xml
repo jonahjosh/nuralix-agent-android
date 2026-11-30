@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Coupler avec %1$s ?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode essaiera %1$s et utilisera la première adresse qui répond.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode se couplera avec %1$s et s’y connectera.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode essaiera %1$s et %2$s et utilisera la première adresse qui répond.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode essaiera %1$s et %2$s et utilisera la première adresse qui répond.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent essaiera %1$s et utilisera la première adresse qui répond.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent se couplera avec %1$s et s’y connectera.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent essaiera %1$s et %2$s et utilisera la première adresse qui répond.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent essaiera %1$s et %2$s et utilisera la première adresse qui répond.</string>
     <string name="app_pairing_confirm_replaces">%1$s Les identifiants enregistrés pour %2$s pourront être remplacés.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

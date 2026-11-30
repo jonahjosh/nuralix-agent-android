@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder Nuralix mark for dark surfaces. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#F3F8F6"
+        android:pathData="M18,86 V22 H32 L62,60 V22 H76 V86 H62 L32,48 V86 Z" />
+    <path
+        android:fillColor="#38DFC0"
+        android:pathData="M32,22 L62,60 V86 L32,48 Z" />
+</vector>

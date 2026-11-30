@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "ai.opencode.feature.settings"
+    namespace = "ai.nuralix.agent.feature.settings"
     // Robolectric resolves the Material Symbol drawables (WhatsNewDotSymbolTests).
     testOptions.unitTests.isIncludeAndroidResources = true
 }

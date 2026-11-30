@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Koppelen met %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode probeert %1$s en schakelt over naar het eerste adres dat reageert.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode koppelt met %1$s en schakelt ernaar over.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode probeert %1$s en %2$s en schakelt over naar het eerste adres dat reageert.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode probeert %1$s en %2$s en schakelt over naar het eerste adres dat reageert.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent probeert %1$s en schakelt over naar het eerste adres dat reageert.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent koppelt met %1$s en schakelt ernaar over.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent probeert %1$s en %2$s en schakelt over naar het eerste adres dat reageert.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent probeert %1$s en %2$s en schakelt over naar het eerste adres dat reageert.</string>
     <string name="app_pairing_confirm_replaces">%1$s Opgeslagen inloggegevens voor %2$s worden mogelijk vervangen.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -72,7 +72,7 @@ anomalyco/opencode-ios `b9e9ee1c52cf6d9724d78e0dda3ad86767ac708d` → `dccec82e4
 - [x] `OpenCode/Drawer/HomeFeature+System.swift` +9/−6 → `HomeFeatureSystem.kt`. dccec82e Calls: time presses from touch-down, give Stop a dead zone, log only real starts
 - [x] `OpenCode/Drawer/HomeFeature+VoiceNavigation.swift` +1/−1 → `HomeFeatureVoiceNavigation.kt`. b0d4a0f0 refactor(browser): centralize browser state ownership and scope BrowserPage
 - [x] `OpenCode/Drawer/HomeFeature.swift` +1/−1 → `HomeFeature.kt`. dccec82e Calls: time presses from touch-down, give Stop a dead zone, log only real starts
-- [x] `OpenCode/Drawer/HomeView.swift` +3/−2 → `feature/drawer/src/main/kotlin/ai/opencode/feature/drawer/HomeView.kt`, `feature/drawer/src/main/kotlin/ai/opencode/feature/drawer/HomeViewState.kt`. b0d4a0f0 refactor(browser): centralize browser state ownership and scope BrowserPage
+- [x] `OpenCode/Drawer/HomeView.swift` +3/−2 → `feature/drawer/src/main/kotlin/ai/nuralix/agent/feature/drawer/HomeView.kt`, `feature/drawer/src/main/kotlin/ai/nuralix/agent/feature/drawer/HomeViewState.kt`. b0d4a0f0 refactor(browser): centralize browser state ownership and scope BrowserPage
 
 ### Tests (3)
 

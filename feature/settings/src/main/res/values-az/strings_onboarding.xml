@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Cütləşdirilir</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Başqa cihazı bu kompüterdəki OpenCode serverinə qoş.</string>
     <string name="settings_onboarding_desktop_pair_device">Cihazı cütləşdir</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Kodu başqa cihazdakı OpenCode tətbiqi ilə skan et və ya linki kopyala.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Kodu başqa cihazdakı Nuralix Agent tətbiqi ilə skan et və ya linki kopyala.</string>
     <string name="settings_onboarding_desktop_copy_link">Linki kopyala</string>
     <string name="settings_onboarding_desktop_pair_expires">4:52 sonra bitir · Yeni kod</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Yeni</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nhər yerdə.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode hər yerdə.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nhər yerdə.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent hər yerdə.</string>
     <string name="settings_onboarding_subhead">Kompüterdən uzaqda da tapşırıqlara başla, sualları cavablandır və dəyişiklikləri nəzərdən keçir.</string>
     <string name="settings_onboarding_instruction">Kompüterində OpenCode tətbiqini aç və Tənzimləmələr → Cütləşdirilir bölməsinə keç.</string>
 

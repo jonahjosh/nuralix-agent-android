@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">დაწყვილება</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">დააკავშირეთ სხვა მოწყობილობა ამ კომპიუტერის OpenCode სერვერთან.</string>
     <string name="settings_onboarding_desktop_pair_device">მოწყობილობის დაწყვილება</string>
-    <string name="settings_onboarding_desktop_pair_device_message">დაასკანერეთ კოდი სხვა მოწყობილობის OpenCode აპით ან დააკოპირეთ ბმული.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">დაასკანერეთ კოდი სხვა მოწყობილობის Nuralix Agent აპით ან დააკოპირეთ ბმული.</string>
     <string name="settings_onboarding_desktop_copy_link">ბმულის კოპირება</string>
     <string name="settings_onboarding_desktop_pair_expires">ვადა იწურება 4:52-ში · ახალი კოდი</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">ახალი</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nყველგან.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode ყველგან.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nყველგან.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent ყველგან.</string>
     <string name="settings_onboarding_subhead">დაიწყეთ ამოცანები, უპასუხეთ კითხვებს და გადახედეთ ცვლილებებს კომპიუტერთან მიუჯდომლად.</string>
     <string name="settings_onboarding_instruction">კომპიუტერზე გახსენით OpenCode და გადადით: პარამეტრები → დაწყვილება.</string>
 

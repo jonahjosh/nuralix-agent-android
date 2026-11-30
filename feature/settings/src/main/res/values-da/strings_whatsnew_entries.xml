@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">App Actions og genveje</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Start et opkald eller en session, eller send en besked via App Actions i Google Assistent, appgenveje eller hurtigindstillinger.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Hold appikonet nede for at se dine seneste sessioner.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Sig »Hey Google, start et stemmeopkald i OpenCode«</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Sig »Hey Google, start et stemmeopkald i Nuralix Agent«</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Statuskugle</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Send fra delingsmenuen</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Del hvad som helst med OpenCode, vælg en session, tilføj en besked, og send uden at åbne appen.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Del hvad som helst med Nuralix Agent, vælg en session, tilføj en besked, og send uden at åbne appen.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Dine seneste sessioner vises i delingsmenuens øverste række.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON-filer og eksporter vedhæftes som filer med deres navne bevaret.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Fortsæt i OpenCode åbner sessionen med det, du delte, i beskedfeltet.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Fortsæt i Nuralix Agent åbner sessionen med det, du delte, i beskedfeltet.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Hvis det ikke kan sendes, sender Send senere det, næste gang du åbner appen.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Del et skærmbillede til OpenCode, skriv et spørgsmål, og tryk på Send</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Del et skærmbillede til Nuralix Agent, skriv et spørgsmål, og tryk på Send</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastaturet følger med sidepanelet</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Start opkald kan ringe op i en valgt eller ny session. Som standard bruges den session, du sidst så.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Vælg blandt dine fastgjorte og seneste sessioner. Feltet viser sessionens aktuelle titel.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Felterne åbner kun appen. Intet sendes, før du taler eller skriver.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Åbn hurtigindstillingerne, tryk på Rediger, og træk OpenCodes felt Åbn session på plads</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Åbn hurtigindstillingerne, tryk på Rediger, og træk Nuralix Agents felt Åbn session på plads</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Intet tastatur over indstillingerne</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Opstartsanimation</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Når appen starter helt forfra, trækker OpenCode-logoet sig sammen og folder sig ud til din session.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Når appen starter helt forfra, trækker Nuralix Agent-logoet sig sammen og folder sig ud til din session.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Træk en session for at fastgøre den</string>
@@ -530,7 +530,7 @@
     <string name="settings_whatsnew_entry_first_run_pairing_fixes_summary">Er udklipsholderen tom, får du besked ved siden af Indsæt, og opsætningen lover ikke længere fjernadgang på et halvt minut.</string>
 
     <!-- 2026-10-21-07-welcome-pairing-copy -->
-    <string name="settings_whatsnew_entry_welcome_pairing_copy_title">Par fra OpenCode-appen</string>
+    <string name="settings_whatsnew_entry_welcome_pairing_copy_title">Par fra Nuralix Agent-appen</string>
     <string name="settings_whatsnew_entry_welcome_pairing_copy_summary">Velkomstskærmen henviser til Indstillinger → Parring i OpenCode på din computer eller /pair i terminalen og viser installationskommandoen, hvis du ikke har OpenCode endnu.</string>
 
     <!-- 2026-10-21-08-session-id-links -->
@@ -540,7 +540,7 @@
     <string name="settings_whatsnew_entry_session_id_links_detail_2">Tryk længe på et link for at kopiere dets id.</string>
     <string name="settings_whatsnew_entry_session_id_links_detail_3">Et id, som serveren ikke kender, vises forkortet.</string>
     <string name="settings_whatsnew_entry_session_id_links_example">Bed agenten om at nævne en anden session med dens id, og tryk på titlen.</string>
-    <string name="settings_whatsnew_entry_session_id_links_prompt">Vis mine fem seneste OpenCode-sessioner med deres sessions-id\'er.</string>
+    <string name="settings_whatsnew_entry_session_id_links_prompt">Vis mine fem seneste Nuralix Agent-sessioner med deres sessions-id\'er.</string>
 
     <!-- 2026-10-21-10-ipad-multiple-windows -->
     <string name="settings_whatsnew_entry_ipad_multiple_windows_title">Flere vinduer på tablets</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Enkel opstart</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode åbner med en enkel skærm og skifter direkte til din session, så snart den er klar, uden indlæsningsanimation.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">Nuralix Agent åbner med en enkel skærm og skifter direkte til din session, så snart den er klar, uden indlæsningsanimation.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Blødere opkaldslyde</string>
@@ -844,7 +844,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Mere stabile serverforbindelser</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode prøver alle serverens adresser på én gang og bruger den, der svarer først. Så genoprettes forbindelsen, når du forlader hjemmet, uden at du skal slå VPN fra og til.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">Nuralix Agent prøver alle serverens adresser på én gang og bruger den, der svarer først. Så genoprettes forbindelsen, når du forlader hjemmet, uden at du skal slå VPN fra og til.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">En adresse, der virkede på dit hjemmenetværk, prøves ikke længere først alle andre steder.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Et kort udfald, oplåsning af telefonen eller åbning af hurtigindstillinger får ikke længere et banner til at blinke. Genopretter forbindelse vises efter få sekunder og Offline efter cirka 12, eller 4, hvis telefonen ikke har netværk.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Åbn en session på en server parret via Tailscale, slå Wi-Fi fra, og arbejd videre</string>

@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "ai.opencode.feature.session"
+    namespace = "ai.nuralix.agent.feature.session"
     // Robolectric resolves the composer's drawables and fonts (ComposerIdentityTests hosts SessionView).
     testOptions.unitTests.isIncludeAndroidResources = true
 }

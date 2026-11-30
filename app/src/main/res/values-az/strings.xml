@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s ilə cütləşdirilsin?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s ünvanını yoxlayacaq və ilk cavab verən ünvana keçəcək.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s ilə cütləşəcək və ona keçəcək.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s və %2$s ünvanlarını yoxlayacaq və ilk cavab verənə keçəcək.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s və %2$s ünvanlarını yoxlayacaq və ilk cavab verənə keçəcək.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent %1$s ünvanını yoxlayacaq və ilk cavab verən ünvana keçəcək.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent %1$s ilə cütləşəcək və ona keçəcək.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent %1$s və %2$s ünvanlarını yoxlayacaq və ilk cavab verənə keçəcək.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent %1$s və %2$s ünvanlarını yoxlayacaq və ilk cavab verənə keçəcək.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s üçün saxlanmış giriş məlumatları əvəz oluna bilər.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

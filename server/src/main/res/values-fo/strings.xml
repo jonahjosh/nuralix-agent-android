@@ -61,7 +61,7 @@
     <string name="server_error_archiving_unsupported">Hesin ambætarin stuðlar ikki arkivering. Dagfør OpenCode á telduni.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode hevur ikki loyvi at fáa samband við eindir á tínum lokalneti. Slá Eindir í nánd til fyri OpenCode í Innstillingum og royn aftur.</string>
+    <string name="server_local_network_denied">Nuralix Agent hevur ikki loyvi at fáa samband við eindir á tínum lokalneti. Slá Eindir í nánd til fyri Nuralix Agent í Innstillingum og royn aftur.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Seta uttan heiti</string>

@@ -61,7 +61,7 @@
     <string name="server_error_archiving_unsupported">Deze server ondersteunt archiveren niet. Werk OpenCode bij op je computer.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode mag geen verbinding maken met apparaten op je lokale netwerk. Schakel Apparaten in de buurt in voor OpenCode in Instellingen en probeer het opnieuw.</string>
+    <string name="server_local_network_denied">Nuralix Agent mag geen verbinding maken met apparaten op je lokale netwerk. Schakel Apparaten in de buurt in voor Nuralix Agent in Instellingen en probeer het opnieuw.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Naamloze sessie</string>

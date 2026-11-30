@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Sidumine</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Ühenda teine seade selle arvuti OpenCode’i serveriga.</string>
     <string name="settings_onboarding_desktop_pair_device">Seo seade</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skaneeri kood teise seadme OpenCode’i rakendusega või kopeeri link.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Skaneeri kood teise seadme Nuralix Agent’i rakendusega või kopeeri link.</string>
     <string name="settings_onboarding_desktop_copy_link">Kopeeri link</string>
     <string name="settings_onboarding_desktop_pair_expires">Aegub 4:52 pärast · Uus kood</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Uus</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nkõikjal.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode kõikjal.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nkõikjal.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent kõikjal.</string>
     <string name="settings_onboarding_subhead">Alusta ülesandeid, vasta küsimustele ja vaata muudatused üle ka arvutist eemal.</string>
     <string name="settings_onboarding_instruction">Ava arvutis OpenCode ja vali Seaded → Sidumine.</string>
 

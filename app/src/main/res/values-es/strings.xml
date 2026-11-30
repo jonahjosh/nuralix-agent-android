@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">¿Emparejar con %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode probará %1$s y cambiará a la primera dirección que responda.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode se emparejará con %1$s y cambiará a esa dirección.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode probará %1$s y %2$s y cambiará a la primera dirección que responda.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode probará %1$s y %2$s y cambiará a la primera dirección que responda.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent probará %1$s y cambiará a la primera dirección que responda.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent se emparejará con %1$s y cambiará a esa dirección.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent probará %1$s y %2$s y cambiará a la primera dirección que responda.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent probará %1$s y %2$s y cambiará a la primera dirección que responda.</string>
     <string name="app_pairing_confirm_replaces">%1$s Puede que se sustituyan las credenciales guardadas de %2$s.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

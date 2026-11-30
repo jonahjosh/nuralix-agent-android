@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">পেয়ারিং</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">এই কম্পিউটারের OpenCode সার্ভারে অন্য ডিভাইস সংযোগ করুন।</string>
     <string name="settings_onboarding_desktop_pair_device">একটি ডিভাইস পেয়ার করুন</string>
-    <string name="settings_onboarding_desktop_pair_device_message">অন্য ডিভাইসে OpenCode অ্যাপ দিয়ে কোডটি স্ক্যান করুন, অথবা লিঙ্ক কপি করুন।</string>
+    <string name="settings_onboarding_desktop_pair_device_message">অন্য ডিভাইসে Nuralix Agent অ্যাপ দিয়ে কোডটি স্ক্যান করুন, অথবা লিঙ্ক কপি করুন।</string>
     <string name="settings_onboarding_desktop_copy_link">লিঙ্ক কপি করুন</string>
     <string name="settings_onboarding_desktop_pair_expires">মেয়াদ শেষ হবে ৪:৫২ পরে · নতুন কোড</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">নতুন</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nযেকোনো জায়গায়।</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode যেকোনো জায়গায়।</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nযেকোনো জায়গায়।</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent যেকোনো জায়গায়।</string>
     <string name="settings_onboarding_subhead">ডেস্ক থেকে দূরেও টাস্ক শুরু করুন, প্রশ্নের উত্তর দিন আর পরিবর্তন পর্যালোচনা করুন।</string>
     <string name="settings_onboarding_instruction">কম্পিউটারে OpenCode খুলে সেটিংস → পেয়ারিং-এ যান।</string>
 

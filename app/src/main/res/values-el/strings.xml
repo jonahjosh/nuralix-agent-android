@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Ζευγοποίηση με %1$s;</string>
-    <string name="app_pairing_confirm_try_one">Το OpenCode θα δοκιμάσει %1$s και θα συνδεθεί στην πρώτη διεύθυνση που θα απαντήσει.</string>
-    <string name="app_pairing_confirm_pair_one">Το OpenCode θα κάνει ζευγοποίηση με %1$s και θα συνδεθεί εκεί.</string>
-    <string name="app_pairing_confirm_try_two">Το OpenCode θα δοκιμάσει %1$s και %2$s και θα συνδεθεί στην πρώτη διεύθυνση που θα απαντήσει.</string>
-    <string name="app_pairing_confirm_try_many">Το OpenCode θα δοκιμάσει %1$s και %2$s και θα συνδεθεί στην πρώτη διεύθυνση που θα απαντήσει.</string>
+    <string name="app_pairing_confirm_try_one">Το Nuralix Agent θα δοκιμάσει %1$s και θα συνδεθεί στην πρώτη διεύθυνση που θα απαντήσει.</string>
+    <string name="app_pairing_confirm_pair_one">Το Nuralix Agent θα κάνει ζευγοποίηση με %1$s και θα συνδεθεί εκεί.</string>
+    <string name="app_pairing_confirm_try_two">Το Nuralix Agent θα δοκιμάσει %1$s και %2$s και θα συνδεθεί στην πρώτη διεύθυνση που θα απαντήσει.</string>
+    <string name="app_pairing_confirm_try_many">Το Nuralix Agent θα δοκιμάσει %1$s και %2$s και θα συνδεθεί στην πρώτη διεύθυνση που θα απαντήσει.</string>
     <string name="app_pairing_confirm_replaces">%1$s Τα αποθηκευμένα διαπιστευτήρια για %2$s ενδέχεται να αντικατασταθούν.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

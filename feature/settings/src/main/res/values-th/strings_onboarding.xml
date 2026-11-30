@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">กำลังจับคู่</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">เชื่อมต่ออุปกรณ์อื่นกับเซิร์ฟเวอร์ OpenCode บนเครื่องนี้</string>
     <string name="settings_onboarding_desktop_pair_device">จับคู่อุปกรณ์</string>
-    <string name="settings_onboarding_desktop_pair_device_message">สแกนรหัสด้วยแอป OpenCode บนอุปกรณ์อื่น หรือคัดลอกลิงก์</string>
+    <string name="settings_onboarding_desktop_pair_device_message">สแกนรหัสด้วยแอป Nuralix Agent บนอุปกรณ์อื่น หรือคัดลอกลิงก์</string>
     <string name="settings_onboarding_desktop_copy_link">คัดลอกลิงก์</string>
     <string name="settings_onboarding_desktop_pair_expires">หมดอายุใน 4:52 · รหัสใหม่</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">ใหม่</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nได้ทุกที่</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode ได้ทุกที่</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nได้ทุกที่</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent ได้ทุกที่</string>
     <string name="settings_onboarding_subhead">เริ่มงาน ตอบคำถาม และตรวจสอบการเปลี่ยนแปลงได้ แม้ไม่ได้อยู่หน้าโต๊ะ</string>
     <string name="settings_onboarding_instruction">เปิด OpenCode บนคอมพิวเตอร์ แล้วไปที่ การตั้งค่า → กำลังจับคู่</string>
 

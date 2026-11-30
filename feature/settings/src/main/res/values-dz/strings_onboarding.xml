@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">ཆ་སྒྲིག་འབད་དོ།</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">འཕྲུལ་ཆས་འདི་གི་ OpenCode སར་བར་ལུ་ཐབས་འཕྲུལ་གཞན་ཅིག་མཐུད།</string>
     <string name="settings_onboarding_desktop_pair_device">ཐབས་འཕྲུལ་ཆ་སྒྲིག་འབད།</string>
-    <string name="settings_onboarding_desktop_pair_device_message">ཐབས་འཕྲུལ་གཞན་ཅིག་གི་ OpenCode གློག་རིམ་གྱིས་གསང་གྲངས་པར་བཤུས་འབད་ ཡང་ན་འབྲེལ་མཐུད་འདྲ་བཤུས་འབད།</string>
+    <string name="settings_onboarding_desktop_pair_device_message">ཐབས་འཕྲུལ་གཞན་ཅིག་གི་ Nuralix Agent གློག་རིམ་གྱིས་གསང་གྲངས་པར་བཤུས་འབད་ ཡང་ན་འབྲེལ་མཐུད་འདྲ་བཤུས་འབད།</string>
     <string name="settings_onboarding_desktop_copy_link">འབྲེལ་མཐུད་འདྲ་བཤུས།</string>
     <string name="settings_onboarding_desktop_pair_expires">4:52 ནང་དུས་ཡོལ་འགྱོཝ་ཨིན་ · གསང་གྲངས་གསརཔ།</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">གསརཔ།</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nས་གནས་ག་ཏེ་ལུ་ཡང་།</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode ས་གནས་ག་ཏེ་ལུ་ཡང་།</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nས་གནས་ག་ཏེ་ལུ་ཡང་།</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent ས་གནས་ག་ཏེ་ལུ་ཡང་།</string>
     <string name="settings_onboarding_subhead">ལཱ་ཁྲི་ལས་ཐག་རིང་སར་ཡང་ ལཱ་འགོ་བཙུགས་ དྲི་བའི་ལན་བརྐྱབ་ བསྒྱུར་བཅོས་ཚུ་བསྐྱར་ཞིབ་འབད།</string>
     <string name="settings_onboarding_instruction">ཁྱོད་ཀྱི་གློག་རིག་གུ་ OpenCode ཁ་ཕྱེ་སྟེ་ སྒྲིག་སྟངས་ཚུ་ → ཆ་སྒྲིག་ནང་འགྱོ།</string>
 

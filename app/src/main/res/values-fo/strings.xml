@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Para við %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode fer at royna %1$s og skifta til fyrstu adressuna, sum svarar.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode fer at para við %1$s og skifta til hana.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode fer at royna %1$s og %2$s og skifta til ta fyrstu, sum svarar.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode fer at royna %1$s og %2$s og skifta til ta fyrstu, sum svarar.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent fer at royna %1$s og skifta til fyrstu adressuna, sum svarar.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent fer at para við %1$s og skifta til hana.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent fer at royna %1$s og %2$s og skifta til ta fyrstu, sum svarar.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent fer at royna %1$s og %2$s og skifta til ta fyrstu, sum svarar.</string>
     <string name="app_pairing_confirm_replaces">%1$s Goymdar innritingarupplýsingar fyri %2$s kunnu verða skiftar út.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

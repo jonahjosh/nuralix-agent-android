@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Muodostetaan laiteparia</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Yhdistä toinen laite tämän tietokoneen OpenCode-palvelimeen.</string>
     <string name="settings_onboarding_desktop_pair_device">Muodosta laitepari</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skannaa koodi toisen laitteen OpenCode-sovelluksella tai kopioi linkki.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Skannaa koodi toisen laitteen Nuralix Agent-sovelluksella tai kopioi linkki.</string>
     <string name="settings_onboarding_desktop_copy_link">Kopioi linkki</string>
     <string name="settings_onboarding_desktop_pair_expires">Vanhenee 4:52 kuluttua · Uusi koodi</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Uusi</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nmissä vain.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode missä vain.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nmissä vain.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent missä vain.</string>
     <string name="settings_onboarding_subhead">Aloita tehtäviä, vastaa kysymyksiin ja tarkista muutoksia muuallakin kuin työpöydän ääressä.</string>
     <string name="settings_onboarding_instruction">Avaa OpenCode tietokoneella ja siirry kohtaan Asetukset → Muodostetaan laiteparia.</string>
 

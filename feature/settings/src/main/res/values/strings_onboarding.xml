@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Pairing</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Connect another device to this machine’s OpenCode server.</string>
     <string name="settings_onboarding_desktop_pair_device">Pair a device</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Scan the code with the OpenCode app on another device, or copy the link.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Scan the code with the Nuralix Agent app on another device, or copy the link.</string>
     <string name="settings_onboarding_desktop_copy_link">Copy link</string>
     <string name="settings_onboarding_desktop_pair_expires">Expires in 4:52 · New code</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">New</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nanywhere.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode anywhere.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nanywhere.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent anywhere.</string>
     <string name="settings_onboarding_subhead">Start tasks, answer questions and review changes away from your desk.</string>
     <string name="settings_onboarding_instruction">On your computer, open OpenCode and go to Settings → Pairing.</string>
 

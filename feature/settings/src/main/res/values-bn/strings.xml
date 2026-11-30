@@ -54,7 +54,7 @@
     <string name="settings_notifications_level_all">সবকিছু</string>
     <string name="settings_notifications_level_attention">শুধু আমাকে প্রয়োজন হলে</string>
     <string name="settings_notifications_off_footer">কোনো সেশন শেষ হলে, প্রশ্ন করলে বা অনুমতির প্রয়োজন হলে বিজ্ঞপ্তি পান।</string>
-    <string name="settings_notifications_blocked_footer">Android সেটিংসে OpenCode-এর জন্য বিজ্ঞপ্তি বন্ধ করা আছে।</string>
+    <string name="settings_notifications_blocked_footer">Android সেটিংসে Nuralix Agent-এর জন্য বিজ্ঞপ্তি বন্ধ করা আছে।</string>
     <string name="settings_notifications_unsupported_footer">এই সার্ভার বিজ্ঞপ্তি সমর্থন করে না। আপনার কম্পিউটারে OpenCode আপডেট করুন।</string>
     <string name="settings_notifications_open_android_settings">Android সেটিংস খুলুন</string>
 
@@ -78,9 +78,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">ডেলিগেটর</string>
     <string name="settings_delegator_other_server_note">“%1$s” অন্য সার্ভারে আছে। এই সার্ভার থেকে একটি বেছে নিন, অথবা সার্ভার বদলান।</string>
-    <string name="settings_delegator_mode_footer">বিল্ট-ইন কোনো সেশন ছাড়াই OpenAI-এ চলে। OpenCode সেশন আপনার সার্ভারের একটি সেশনে কাজ করে।</string>
+    <string name="settings_delegator_mode_footer">বিল্ট-ইন কোনো সেশন ছাড়াই OpenAI-এ চলে। Nuralix Agent সেশন আপনার সার্ভারের একটি সেশনে কাজ করে।</string>
     <string name="settings_delegator_built_in">বিল্ট-ইন</string>
-    <string name="settings_delegator_opencode_session">OpenCode সেশন</string>
+    <string name="settings_delegator_opencode_session">Nuralix Agent সেশন</string>
     <string name="settings_delegator_target_header">লক্ষ্য সেশন</string>
     <string name="settings_delegator_target_footer">স্বয়ংক্রিয় বেছে নিলে এই সার্ভারের “Voice” সেশন ব্যবহার হয়। স্ক্রিনের সেশন বেছে নিলে পর্দায় খোলা সেশন ব্যবহার হয়।</string>
     <string name="settings_delegator_automatic">স্বয়ংক্রিয়</string>

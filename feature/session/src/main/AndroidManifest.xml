@@ -4,7 +4,7 @@
     <application>
         <!-- Session › Export: the written file, offered to the share sheet (SessionExportClient). -->
         <provider
-            android:name="ai.opencode.feature.session.SessionExportFileProvider"
+            android:name="ai.nuralix.agent.feature.session.SessionExportFileProvider"
             android:authorities="${applicationId}.sessionexport"
             android:exported="false"
             android:grantUriPermissions="true">

@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Çiftimi</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Lidh një pajisje tjetër me serverin OpenCode të këtij kompjuteri.</string>
     <string name="settings_onboarding_desktop_pair_device">Çifto një pajisje</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skano kodin me aplikacionin OpenCode në një pajisje tjetër ose kopjo lidhjen.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Skano kodin me aplikacionin Nuralix Agent në një pajisje tjetër ose kopjo lidhjen.</string>
     <string name="settings_onboarding_desktop_copy_link">Kopjo lidhjen</string>
     <string name="settings_onboarding_desktop_pair_expires">Skadon pas 4:52 · Kod i ri</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">E re</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nkudo.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode kudo.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nkudo.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent kudo.</string>
     <string name="settings_onboarding_subhead">Nis detyra, përgjigju pyetjeve dhe rishiko ndryshimet larg tryezës së punës.</string>
     <string name="settings_onboarding_instruction">Në kompjuter, hap OpenCode dhe shko te Cilësimet → Çiftimi.</string>
 

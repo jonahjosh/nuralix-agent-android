@@ -54,7 +54,7 @@
     <string name="settings_notifications_level_all">Hər şey</string>
     <string name="settings_notifications_level_attention">Yalnız mənə ehtiyac olanda</string>
     <string name="settings_notifications_off_footer">Sessiya bitəndə, sual verəndə və ya icazə lazım olanda bildiriş alın.</string>
-    <string name="settings_notifications_blocked_footer">Android tənzimləmələrində OpenCode üçün bildirişlər söndürülüb.</string>
+    <string name="settings_notifications_blocked_footer">Android tənzimləmələrində Nuralix Agent üçün bildirişlər söndürülüb.</string>
     <string name="settings_notifications_unsupported_footer">Bu server bildirişləri dəstəkləmir. Kompüterinizdə OpenCode-u yeniləyin.</string>
     <string name="settings_notifications_open_android_settings">Android tənzimləmələrini aç</string>
 
@@ -78,9 +78,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">Həvaləçi</string>
     <string name="settings_delegator_other_server_note">“%1$s” başqa serverdədir. Bu serverdən birini seçin və ya serveri dəyişin.</string>
-    <string name="settings_delegator_mode_footer">Daxili rejim OpenAI üzərində sessiyasız işləyir. OpenCode sessiyası isə serverinizdəki sessiyada işləyir.</string>
+    <string name="settings_delegator_mode_footer">Daxili rejim OpenAI üzərində sessiyasız işləyir. Nuralix Agent sessiyası isə serverinizdəki sessiyada işləyir.</string>
     <string name="settings_delegator_built_in">Daxili</string>
-    <string name="settings_delegator_opencode_session">OpenCode sessiyası</string>
+    <string name="settings_delegator_opencode_session">Nuralix Agent sessiyası</string>
     <string name="settings_delegator_target_header">Hədəf sessiya</string>
     <string name="settings_delegator_target_footer">Avtomatik seçim bu serverdəki “Voice” sessiyasından istifadə edir. Baxılan sessiya seçimi ekrandakı sessiyadan istifadə edir.</string>
     <string name="settings_delegator_automatic">Avtomatik</string>

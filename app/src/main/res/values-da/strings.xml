@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Par med %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode prøver %1$s og skifter til den første adresse, der svarer.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode parrer med %1$s og skifter til den.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode prøver %1$s og %2$s og skifter til den første, der svarer.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode prøver %1$s og %2$s og skifter til den første, der svarer.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent prøver %1$s og skifter til den første adresse, der svarer.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent parrer med %1$s og skifter til den.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent prøver %1$s og %2$s og skifter til den første, der svarer.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent prøver %1$s og %2$s og skifter til den første, der svarer.</string>
     <string name="app_pairing_confirm_replaces">%1$s Gemte loginoplysninger til %2$s kan blive erstattet.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

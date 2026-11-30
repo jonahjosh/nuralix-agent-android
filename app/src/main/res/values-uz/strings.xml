@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">%1$s bilan juftlansinmi?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode %1$s manzilini sinab ko\'radi va birinchi javob bergan manzilga o\'tadi.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode %1$s bilan juftlanadi va unga o\'tadi.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode %1$s va %2$s manzillarini sinab ko\'radi va birinchi javob berganiga o\'tadi.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode %1$s va %2$s manzillarini sinab ko\'radi va birinchi javob berganiga o\'tadi.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent %1$s manzilini sinab ko\'radi va birinchi javob bergan manzilga o\'tadi.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent %1$s bilan juftlanadi va unga o\'tadi.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent %1$s va %2$s manzillarini sinab ko\'radi va birinchi javob berganiga o\'tadi.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent %1$s va %2$s manzillarini sinab ko\'radi va birinchi javob berganiga o\'tadi.</string>
     <string name="app_pairing_confirm_replaces">%1$s %2$s uchun saqlangan kirish ma\'lumotlari almashtirilishi mumkin.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

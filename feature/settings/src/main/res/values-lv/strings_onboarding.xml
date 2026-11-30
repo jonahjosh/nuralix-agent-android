@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Savieno pārī</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Pievieno citu ierīci šī datora OpenCode serverim.</string>
     <string name="settings_onboarding_desktop_pair_device">Savienot ierīci pārī</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skenē kodu ar OpenCode lietotni citā ierīcē vai kopē saiti.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Skenē kodu ar Nuralix Agent lietotni citā ierīcē vai kopē saiti.</string>
     <string name="settings_onboarding_desktop_copy_link">Kopēt saiti</string>
     <string name="settings_onboarding_desktop_pair_expires">Derīgs vēl 4:52 · Jauns kods</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Jauns</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\njebkur.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode jebkur.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\njebkur.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent jebkur.</string>
     <string name="settings_onboarding_subhead">Sāc uzdevumus, atbildi uz jautājumiem un pārskati izmaiņas, neesot pie datora.</string>
     <string name="settings_onboarding_instruction">Datorā atver OpenCode un dodies uz Iestatījumi → Savieno pārī.</string>
 

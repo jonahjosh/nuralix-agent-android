@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">App Actions dan pintasan</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Mulai panggilan atau sesi, atau kirim pesan, lewat App Actions Google Assistant, pintasan aplikasi, atau Pengaturan cepat.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Tekan tahan ikon aplikasi untuk melihat sesi terbaru.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Ucapkan “Hey Google, mulai panggilan suara di OpenCode”</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">Ucapkan “Hey Google, mulai panggilan suara di Nuralix Agent”</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Bola status</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Kirim dari panel berbagi</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Bagikan apa saja ke OpenCode, pilih sesi, tambahkan pesan, lalu kirim tanpa membuka aplikasi.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">Bagikan apa saja ke Nuralix Agent, pilih sesi, tambahkan pesan, lalu kirim tanpa membuka aplikasi.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Sesi terbaru Anda muncul di baris teratas panel berbagi.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">Berkas JSON dan hasil ekspor dilampirkan sebagai berkas dengan nama tetap utuh.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Lanjutkan di OpenCode membuka sesi dengan konten yang Anda bagikan di kotak pesan.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Lanjutkan di Nuralix Agent membuka sesi dengan konten yang Anda bagikan di kotak pesan.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Jika belum bisa dikirim, Kirim nanti akan mengirimnya saat Anda membuka aplikasi lagi.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Bagikan tangkapan layar ke OpenCode, tulis pertanyaan, lalu ketuk Kirim</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Bagikan tangkapan layar ke Nuralix Agent, tulis pertanyaan, lalu ketuk Kirim</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Keyboard bergeser bersama panel samping</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Mulai panggilan bisa menelepon di sesi pilihan Anda atau sesi baru. Jika tidak diubah, sesi yang terakhir Anda lihat akan digunakan.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Pilih dari sesi yang disematkan dan sesi terbaru; ubin menampilkan judul sesi saat ini.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Ubin hanya membuka aplikasi: tidak ada yang dikirim sampai Anda berbicara atau mengetik.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Buka Pengaturan cepat, ketuk Sunting, lalu seret ubin Buka sesi OpenCode ke tempatnya</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Buka Pengaturan cepat, ketuk Sunting, lalu seret ubin Buka sesi Nuralix Agent ke tempatnya</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Keyboard tak menutupi pengaturan</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Animasi mekar saat dibuka</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Saat aplikasi dibuka dari keadaan tertutup, logo OpenCode mengerut lalu mekar ke tampilan sesi Anda.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Saat aplikasi dibuka dari keadaan tertutup, logo Nuralix Agent mengerut lalu mekar ke tampilan sesi Anda.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Seret sesi untuk menyematkan</string>
@@ -530,7 +530,7 @@
     <string name="settings_whatsnew_entry_first_run_pairing_fixes_summary">Jika papan klip kosong saat menempel, keterangannya muncul di samping Tempel. Penyiapan juga tidak lagi menjanjikan akses jarak jauh dalam setengah menit.</string>
 
     <!-- 2026-10-21-07-welcome-pairing-copy -->
-    <string name="settings_whatsnew_entry_welcome_pairing_copy_title">Pasangkan dari aplikasi OpenCode</string>
+    <string name="settings_whatsnew_entry_welcome_pairing_copy_title">Pasangkan dari aplikasi Nuralix Agent</string>
     <string name="settings_whatsnew_entry_welcome_pairing_copy_summary">Layar sambutan mengarahkan Anda ke Pengaturan → Memasangkan di OpenCode pada komputer, atau /pair di terminal, beserta perintah instalasi bagi yang belum memiliki OpenCode.</string>
 
     <!-- 2026-10-21-08-session-id-links -->
@@ -540,7 +540,7 @@
     <string name="settings_whatsnew_entry_session_id_links_detail_2">Tekan lama untuk menyalin ID-nya.</string>
     <string name="settings_whatsnew_entry_session_id_links_detail_3">ID yang tidak dikenali server ini ditampilkan lebih singkat.</string>
     <string name="settings_whatsnew_entry_session_id_links_example">Minta agen menyebutkan sesi lain berdasarkan ID-nya, lalu ketuk judulnya.</string>
-    <string name="settings_whatsnew_entry_session_id_links_prompt">Tampilkan lima sesi OpenCode terbaru saya beserta ID sesinya.</string>
+    <string name="settings_whatsnew_entry_session_id_links_prompt">Tampilkan lima sesi Nuralix Agent terbaru saya beserta ID sesinya.</string>
 
     <!-- 2026-10-21-10-ipad-multiple-windows -->
     <string name="settings_whatsnew_entry_ipad_multiple_windows_title">Beberapa jendela di tablet</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Tampilan awal sederhana</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode dibuka dengan layar polos dan langsung beralih ke sesi begitu siap, tanpa animasi pemuatan.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">Nuralix Agent dibuka dengan layar polos dan langsung beralih ke sesi begitu siap, tanpa animasi pemuatan.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Suara panggilan lebih lembut</string>
@@ -698,7 +698,7 @@
 
     <!-- 2026-10-28-02-welcome-preview -->
     <string name="settings_whatsnew_entry_welcome_preview_title">Pratinjau sambutan</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Sambutan baru saat pertama dibuka menampilkan OpenCode bekerja di laptop yang diarahkan dari ponsel, lalu memasangkan dalam satu langkah. Aktifkan Pratinjau sambutan di Pengaturan › Eksperimental › Panel samping dan ketuk Tampilkan sambutan untuk melihatnya; tutup untuk kembali.</string>
+    <string name="settings_whatsnew_entry_welcome_preview_summary">Sambutan baru saat pertama dibuka menampilka OpenCode bekerja di laptop yang diarahkan dari ponsel, lalu memasangkan dalam satu langkah. Aktifkan Pratinjau sambutan di Pengaturan › Eksperimental › Panel samping dan ketuk Tampilkan sambutan untuk melihatnya; tutup untuk kembali.</string>
 
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Pilih teks di kolom pesan</string>
@@ -844,7 +844,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Koneksi server lebih stabil</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode mencoba semua alamat server sekaligus dan memakai yang merespons lebih dulu, sehingga koneksi pulih saat Anda meninggalkan rumah tanpa perlu mematikan lalu menyalakan VPN.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">Nuralix Agent mencoba semua alamat server sekaligus dan memakai yang merespons lebih dulu, sehingga koneksi pulih saat Anda meninggalkan rumah tanpa perlu mematikan lalu menyalakan VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Alamat yang berhasil di jaringan rumah tidak lagi selalu dicoba lebih dulu di jaringan lain.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Koneksi terputus sesaat, membuka kunci ponsel, atau menarik Pengaturan cepat tidak lagi memunculkan spanduk sekilas. Menyambungkan ulang muncul setelah beberapa detik, lalu Luring setelah sekitar 12 detik, atau 4 detik jika ponsel tidak punya jaringan.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Saat sesi terbuka di server yang dipasangkan lewat Tailscale, matikan Wi-Fi dan terus bekerja</string>

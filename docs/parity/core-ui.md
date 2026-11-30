@@ -1,6 +1,6 @@
 # Parity: core-ui
 
-Module: `:core` (`ai.opencode.core.ui`, `ai.opencode.core.motion`, `core/src/main/res`). iOS
+Module: `:core` (`ai.nuralix.agent.core.ui`, `ai.nuralix.agent.core.motion`, `core/src/main/res`). iOS
 files: `OpenCode/Core/Theme/`, `OpenCode/Core/Motion/`, `OpenCode/Core/RollingNumber/`,
 `Glass.swift`, `TapTarget.swift`, `BackSwipe.swift`. Non-visual Core files are in
 [core.md](core.md).
@@ -98,7 +98,7 @@ the OpenCode desktop design system (`packages/ui`, theme `oc-2`), not iOS's SF /
   44 dp arms, following the 16 dp window radius just outside the window, scene dimmed outside it). Their bars, panels and hint text use the desktop tokens.
 - Welcome illustration: the phone mock depicts the restyled Android app (flat header, desktop
   greys, hairline composer) rather than the iOS app's glass chrome.
-Paths below are relative to `core/src/main/kotlin/ai/opencode/core/`.
+Paths below are relative to `core/src/main/kotlin/ai/nuralix/agent/core/`.
 
 ## Files
 

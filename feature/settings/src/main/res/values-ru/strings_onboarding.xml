@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Сопряжение</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Подключите другое устройство к серверу OpenCode на этом компьютере.</string>
     <string name="settings_onboarding_desktop_pair_device">Создать пару с устройством</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Отсканируйте код в приложении OpenCode на другом устройстве или скопируйте ссылку.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Отсканируйте код в приложении Nuralix Agent на другом устройстве или скопируйте ссылку.</string>
     <string name="settings_onboarding_desktop_copy_link">Копировать ссылку</string>
     <string name="settings_onboarding_desktop_pair_expires">Истекает через 4:52 · Новый код</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Новое</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nгде угодно.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode где угодно.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nгде угодно.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent где угодно.</string>
     <string name="settings_onboarding_subhead">Запускайте задачи, отвечайте на вопросы и проверяйте изменения вдали от компьютера.</string>
     <string name="settings_onboarding_instruction">На компьютере откройте OpenCode и перейдите в Настройки → Сопряжение.</string>
 

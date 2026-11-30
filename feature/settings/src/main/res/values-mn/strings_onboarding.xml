@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Хослуулж байна</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Энэ компьютерийн OpenCode серверт өөр төхөөрөмж холбоно уу.</string>
     <string name="settings_onboarding_desktop_pair_device">Төхөөрөмж хослуулах</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Өөр төхөөрөмжийн OpenCode аппаар кодыг сканнердах эсвэл холбоосыг хуулна уу.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Өөр төхөөрөмжийн Nuralix Agent аппаар кодыг сканнердах эсвэл холбоосыг хуулна уу.</string>
     <string name="settings_onboarding_desktop_copy_link">Холбоосыг хуулах</string>
     <string name="settings_onboarding_desktop_pair_expires">4:52 дараа хүчингүй болно · Шинэ код</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Шинэ</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nхаана ч.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode хаана ч.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nхаана ч.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent хаана ч.</string>
     <string name="settings_onboarding_subhead">Ширээнээсээ хол байсан ч даалгавар эхлүүлж, асуултад хариулж, өөрчлөлтүүдийг хянаарай.</string>
     <string name="settings_onboarding_instruction">Компьютер дээрээ OpenCode-ийг нээгээд Тохиргоо → Хослуулж байна руу орно уу.</string>
 

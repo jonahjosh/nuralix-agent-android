@@ -73,7 +73,7 @@
     <string name="server_error_archiving_unsupported">Tento server nepodporuje archivaci. Aktualizujte OpenCode na svém počítači.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode nemá povolený přístup k zařízením v místní síti. V nastavení povolte pro OpenCode oprávnění Zařízení v okolí a zkuste to znovu.</string>
+    <string name="server_local_network_denied">Nuralix Agent nemá povolený přístup k zařízením v místní síti. V nastavení povolte pro Nuralix Agent oprávnění Zařízení v okolí a zkuste to znovu.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Relace bez názvu</string>

@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Pörun</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Tengdu annað tæki við OpenCode-netþjón þessarar tölvu.</string>
     <string name="settings_onboarding_desktop_pair_device">Para tæki</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skannaðu kóðann með OpenCode-forritinu í öðru tæki eða afritaðu tengilinn.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Skannaðu kóðann með Nuralix Agent-forritinu í öðru tæki eða afritaðu tengilinn.</string>
     <string name="settings_onboarding_desktop_copy_link">Afritaðu tengil</string>
     <string name="settings_onboarding_desktop_pair_expires">Rennur út eftir 4:52 · Nýr kóði</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Nýtt</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nhvar sem er.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode hvar sem er.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nhvar sem er.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent hvar sem er.</string>
     <string name="settings_onboarding_subhead">Byrjaðu á verkefnum, svaraðu spurningum og farðu yfir breytingar þótt þú sért ekki við tölvuna.</string>
     <string name="settings_onboarding_instruction">Opnaðu OpenCode í tölvunni og farðu í Stillingar → Pörun.</string>
 

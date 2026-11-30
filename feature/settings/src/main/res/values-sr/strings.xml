@@ -55,7 +55,7 @@
     <string name="settings_notifications_level_all">Све</string>
     <string name="settings_notifications_level_attention">Само кад захтева пажњу</string>
     <string name="settings_notifications_off_footer">Добијајте обавештење кад се сесија заврши, постави питање или тражи дозволу.</string>
-    <string name="settings_notifications_blocked_footer">Обавештења за OpenCode су искључена у Android подешавањима.</string>
+    <string name="settings_notifications_blocked_footer">Обавештења за Nuralix Agent су искључена у Android подешавањима.</string>
     <string name="settings_notifications_unsupported_footer">Овај сервер не подржава обавештења. Ажурирајте OpenCode на свом рачунару.</string>
     <string name="settings_notifications_open_android_settings">Отвори Android подешавања</string>
 
@@ -79,9 +79,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">Делегатор</string>
     <string name="settings_delegator_other_server_note">„%1$s“ је на другом серверу. Изаберите сесију на овом серверу или промените сервер.</string>
-    <string name="settings_delegator_mode_footer">Уграђени режим користи OpenAI, без сесије. Режим OpenCode сесије ради у сесији на вашем серверу.</string>
+    <string name="settings_delegator_mode_footer">Уграђени режим користи OpenAI, без сесије. Режим Nuralix Agent сесије ради у сесији на вашем серверу.</string>
     <string name="settings_delegator_built_in">Уграђени</string>
-    <string name="settings_delegator_opencode_session">OpenCode сесија</string>
+    <string name="settings_delegator_opencode_session">Nuralix Agent сесија</string>
     <string name="settings_delegator_target_header">Циљна сесија</string>
     <string name="settings_delegator_target_footer">Аутоматски користи сесију „Глас“ на овом серверу. Приказана сесија користи ону на екрану.</string>
     <string name="settings_delegator_automatic">Аутоматски</string>

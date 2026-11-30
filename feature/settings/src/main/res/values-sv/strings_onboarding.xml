@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Parkoppling</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Anslut en annan enhet till den här datorns OpenCode-server.</string>
     <string name="settings_onboarding_desktop_pair_device">Para ihop en enhet</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skanna koden med OpenCode-appen på en annan enhet eller kopiera länken.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Skanna koden med Nuralix Agent-appen på en annan enhet eller kopiera länken.</string>
     <string name="settings_onboarding_desktop_copy_link">Kopiera länk</string>
     <string name="settings_onboarding_desktop_pair_expires">Går ut om 4:52 · Ny kod</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Nytt</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\növerallt.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode överallt.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\növerallt.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent överallt.</string>
     <string name="settings_onboarding_subhead">Starta uppgifter, svara på frågor och granska ändringar när du är borta från datorn.</string>
     <string name="settings_onboarding_instruction">Öppna OpenCode på datorn och gå till Inställningar → Parkoppling.</string>
 

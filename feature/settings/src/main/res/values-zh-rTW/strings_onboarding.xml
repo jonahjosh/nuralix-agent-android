@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">配對</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">將其他裝置連線到這台電腦的 OpenCode 伺服器。</string>
     <string name="settings_onboarding_desktop_pair_device">配對裝置</string>
-    <string name="settings_onboarding_desktop_pair_device_message">使用另一台裝置上的 OpenCode 應用程式掃描配對碼，或複製連結。</string>
+    <string name="settings_onboarding_desktop_pair_device_message">使用另一台裝置上的 Nuralix Agent 應用程式掃描配對碼，或複製連結。</string>
     <string name="settings_onboarding_desktop_copy_link">複製連結</string>
     <string name="settings_onboarding_desktop_pair_expires">4:52 後失效 · 產生新碼</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">最新</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\n隨處可用。</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode 隨處可用。</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\n隨處可用。</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent 隨處可用。</string>
     <string name="settings_onboarding_subhead">離開桌前，也能啟動任務、回答問題和檢閱變更。</string>
     <string name="settings_onboarding_instruction">在電腦上開啟 OpenCode，前往「設定 → 配對」。</string>
 

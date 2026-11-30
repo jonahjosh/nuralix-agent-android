@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "ai.opencode.server"
+    namespace = "ai.nuralix.agent.server"
     // Shared test support (WireFixture, the network block's guard plugin) for modules above.
     testFixtures { enable = true }
 }

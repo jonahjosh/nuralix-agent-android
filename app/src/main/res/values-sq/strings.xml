@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Të çiftohet me %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode do të provojë %1$s dhe do të kalojë tek adresa e parë që përgjigjet.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode do të çiftohet me %1$s dhe do të kalojë tek ai.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode do të provojë %1$s dhe %2$s dhe do të kalojë tek adresa e parë që përgjigjet.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode do të provojë %1$s dhe %2$s dhe do të kalojë tek adresa e parë që përgjigjet.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent do të provojë %1$s dhe do të kalojë tek adresa e parë që përgjigjet.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent do të çiftohet me %1$s dhe do të kalojë tek ai.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent do të provojë %1$s dhe %2$s dhe do të kalojë tek adresa e parë që përgjigjet.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent do të provojë %1$s dhe %2$s dhe do të kalojë tek adresa e parë që përgjigjet.</string>
     <string name="app_pairing_confirm_replaces">%1$s Të dhënat e ruajtura të hyrjes për %2$s mund të zëvendësohen.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

@@ -61,7 +61,7 @@
     <string name="server_error_archiving_unsupported">Ky server nuk mbështet arkivimin. Përditëso OpenCode në kompjuterin tënd.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode nuk ka leje të lidhet me pajisjet në rrjetin lokal. Aktivizo Pajisjet në afërsi për OpenCode te Cilësimet, pastaj provo sërish.</string>
+    <string name="server_local_network_denied">Nuralix Agent nuk ka leje të lidhet me pajisjet në rrjetin lokal. Aktivizo Pajisjet në afërsi për Nuralix Agent te Cilësimet, pastaj provo sërish.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Sesion pa titull</string>

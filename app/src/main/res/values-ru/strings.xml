@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Создать пару с %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode проверит %1$s и переключится на первый ответивший адрес.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode создаст пару с %1$s и переключится на него.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode проверит %1$s и %2$s и переключится на первый ответивший адрес.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode проверит %1$s и %2$s и переключится на первый ответивший адрес.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent проверит %1$s и переключится на первый ответивший адрес.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent создаст пару с %1$s и переключится на него.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent проверит %1$s и %2$s и переключится на первый ответивший адрес.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent проверит %1$s и %2$s и переключится на первый ответивший адрес.</string>
     <string name="app_pairing_confirm_replaces">%1$s Сохранённые учётные данные для %2$s могут быть заменены.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

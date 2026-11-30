@@ -47,7 +47,7 @@
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_title">Tətbiq əməliyyatları və qısa yollar</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_summary">Google Assistant tətbiq əməliyyatları, tətbiqin qısa yolları və ya Sürətli tənzimləmələr vasitəsilə zəngə və ya sessiyaya başlayın, yaxud mesaj göndərin.</string>
     <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_detail_1">Son sessiyaları görmək üçün tətbiqin ikonunu basıb saxlayın.</string>
-    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google, OpenCode-da səsli zəng başlat” deyin</string>
+    <string name="settings_whatsnew_entry_siri_shortcuts_spotlight_example">“Hey Google, Nuralix Agent-da səsli zəng başlat” deyin</string>
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Status kürəsi</string>
@@ -165,12 +165,12 @@
 
     <!-- 2026-10-12-07-share-sheet-sends -->
     <string name="settings_whatsnew_entry_share_sheet_sends_title">Paylaşım panelindən göndərin</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_summary">İstənilən məzmunu OpenCode ilə paylaşın, sessiya seçin, mesaj əlavə edin və tətbiqi açmadan göndərin.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_summary">İstənilən məzmunu Nuralix Agent ilə paylaşın, sessiya seçin, mesaj əlavə edin və tətbiqi açmadan göndərin.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_1">Son istifadə etdiyiniz sessiyalar paylaşım panelinin üst sətrində görünür.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_2">JSON faylları və ixrac edilmiş məlumatlar adları dəyişmədən fayl kimi əlavə olunur.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“OpenCode-da davam et” sessiyanı açır və paylaşdığınızı mesaj xanasına yerləşdirir.</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“Nuralix Agent-da davam et” sessiyanı açır və paylaşdığınızı mesaj xanasına yerləşdirir.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Göndərmək alınmasa, “Sonra göndər” tətbiqi növbəti dəfə açanda onu göndərir.</string>
-    <string name="settings_whatsnew_entry_share_sheet_sends_example">Ekran görüntüsünü OpenCode ilə paylaşın, sual yazın və “Göndər”ə toxunun</string>
+    <string name="settings_whatsnew_entry_share_sheet_sends_example">Ekran görüntüsünü Nuralix Agent ilə paylaşın, sual yazın və “Göndər”ə toxunun</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klaviatura yan panellə sürüşür</string>
@@ -267,7 +267,7 @@
     <string name="settings_whatsnew_entry_control_center_sessions_detail_2">Zəng başlat seçdiyiniz və ya yeni sessiyada zəng başlada bilər. Dəyişməsəniz, son baxdığınız sessiyaya zəng edir.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_3">Bərkidilmiş və son istifadə olunan sessiyalardan seçin; qısayolda sessiyanın cari başlığı göstərilir.</string>
     <string name="settings_whatsnew_entry_control_center_sessions_detail_4">Qısayollar yalnız tətbiqi açır: siz danışana və ya yazana qədər heç nə göndərilmir.</string>
-    <string name="settings_whatsnew_entry_control_center_sessions_example">Sürətli tənzimləmələri açın, Redaktə et düyməsinə toxunun və OpenCode-un Sessiyanı aç qısayolunu yerinə sürükləyin</string>
+    <string name="settings_whatsnew_entry_control_center_sessions_example">Sürətli tənzimləmələri açın, Redaktə et düyməsinə toxunun və Nuralix Agent-un Sessiyanı aç qısayolunu yerinə sürükləyin</string>
 
     <!-- 2026-10-15-01-settings-keyboard-down -->
     <string name="settings_whatsnew_entry_settings_keyboard_down_title">Tənzimləmələrdə klaviatura gizlənir</string>
@@ -364,7 +364,7 @@
 
     <!-- 2026-10-18-04-launch-bloom -->
     <string name="settings_whatsnew_entry_launch_bloom_title">Açılış animasiyası</string>
-    <string name="settings_whatsnew_entry_launch_bloom_summary">Tətbiq sıfırdan açılarkən OpenCode nişanı yığılır, sonra genişlənərək sessiyanıza keçid edir.</string>
+    <string name="settings_whatsnew_entry_launch_bloom_summary">Tətbiq sıfırdan açılarkən Nuralix Agent nişanı yığılır, sonra genişlənərək sessiyanıza keçid edir.</string>
 
     <!-- 2026-10-18-05-drag-to-pin -->
     <string name="settings_whatsnew_entry_drag_to_pin_title">Sessiyanı sürükləyib bərkit</string>
@@ -530,7 +530,7 @@
     <string name="settings_whatsnew_entry_first_run_pairing_fixes_summary">Mübadilə buferi boş olduqda yapışdırmağa cəhd etsəniz, bu, Yapışdır seçiminin yanında bildirilir. Quraşdırma artıq yarım dəqiqəyə uzaqdan giriş vəd etmir.</string>
 
     <!-- 2026-10-21-07-welcome-pairing-copy -->
-    <string name="settings_whatsnew_entry_welcome_pairing_copy_title">OpenCode tətbiqindən cütləşdirin</string>
+    <string name="settings_whatsnew_entry_welcome_pairing_copy_title">Nuralix Agent tətbiqindən cütləşdirin</string>
     <string name="settings_whatsnew_entry_welcome_pairing_copy_summary">Qarşılama ekranı kompüterinizdəki OpenCode tətbiqində Tənzimləmələr → Cütləşdirmə bölməsinə və ya terminalda /pair əmrinə yönləndirir. OpenCode hələ quraşdırılmayıbsa, quraşdırma əmri də göstərilir.</string>
 
     <!-- 2026-10-21-08-session-id-links -->
@@ -540,7 +540,7 @@
     <string name="settings_whatsnew_entry_session_id_links_detail_2">ID-ni kopyalamaq üçün onu basıb saxlayın.</string>
     <string name="settings_whatsnew_entry_session_id_links_detail_3">Bu serverin tanımadığı ID qısaldılmış görünür.</string>
     <string name="settings_whatsnew_entry_session_id_links_example">Agentdən başqa sessiyanı ID-si ilə qeyd etməsini istəyin, sonra başlığa toxunun.</string>
-    <string name="settings_whatsnew_entry_session_id_links_prompt">Ən son beş OpenCode sessiyamı sessiya ID-ləri ilə birlikdə sadala.</string>
+    <string name="settings_whatsnew_entry_session_id_links_prompt">Ən son beş Nuralix Agent sessiyamı sessiya ID-ləri ilə birlikdə sadala.</string>
 
     <!-- 2026-10-21-10-ipad-multiple-windows -->
     <string name="settings_whatsnew_entry_ipad_multiple_windows_title">Planşetlərdə bir neçə pəncərə</string>
@@ -553,7 +553,7 @@
 
     <!-- 2026-10-21-11-plain-launch -->
     <string name="settings_whatsnew_entry_plain_launch_title">Sadə açılış</string>
-    <string name="settings_whatsnew_entry_plain_launch_summary">OpenCode sadə ekranla açılır və sessiyanız hazır olan kimi yüklənmə animasiyası olmadan birbaşa ona keçir.</string>
+    <string name="settings_whatsnew_entry_plain_launch_summary">Nuralix Agent sadə ekranla açılır və sessiyanız hazır olan kimi yüklənmə animasiyası olmadan birbaşa ona keçir.</string>
 
     <!-- 2026-10-21-12-breath-ping-call-sounds -->
     <string name="settings_whatsnew_entry_breath_ping_call_sounds_title">Daha yumşaq zəng səsləri</string>
@@ -698,7 +698,7 @@
 
     <!-- 2026-10-28-02-welcome-preview -->
     <string name="settings_whatsnew_entry_welcome_preview_title">Qarşılama önbaxışı</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Yeni ilk açılış ekranı noutbukda işləyən və telefonla idarə olunan OpenCode-u göstərir, sonra bir addımda cütləşdirir. Baxmaq üçün Tənzimləmələr › Eksperimental › Yan panel bölməsində Qarşılama önbaxışını aktiv edib Qarşılamanı göstər düyməsinə toxunun. Bağlayanda əvvəlki ekrana qayıdırsınız.</string>
+    <string name="settings_whatsnew_entry_welcome_preview_summary">Yeni ilk açılış ekranı noutbukda işləyən və telefonla idarə oluna OpenCode-u göstərir, sonra bir addımda cütləşdirir. Baxmaq üçün Tənzimləmələr › Eksperimental › Yan panel bölməsində Qarşılama önbaxışını aktiv edib Qarşılamanı göstər düyməsinə toxunun. Bağlayanda əvvəlki ekrana qayıdırsınız.</string>
 
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Yazma sahəsində mətn seçimi</string>
@@ -844,7 +844,7 @@
 
     <!-- 2026-11-06-02-server-addresses -->
     <string name="settings_whatsnew_entry_server_addresses_title">Daha sabit server əlaqələri</string>
-    <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode serverin bütün ünvanlarını eyni vaxtda yoxlayır və ilk cavab verəndən istifadə edir. Beləliklə, evdən çıxanda VPN-i söndürüb yandırmadan yenidən qoşulur.</string>
+    <string name="settings_whatsnew_entry_server_addresses_summary">Nuralix Agent serverin bütün ünvanlarını eyni vaxtda yoxlayır və ilk cavab verəndən istifadə edir. Beləliklə, evdən çıxanda VPN-i söndürüb yandırmadan yenidən qoşulur.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Ev şəbəkəsində işləyən ünvan artıq başqa hər yerdə ilk olaraq yoxlanmır.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_2">Qısa bağlantı kəsilməsi, telefonun kilidini açmaq və ya Sürətli tənzimləmələri aşağı çəkmək artıq bildiriş zolağını yanıb-söndürmür. Yenidən qoşulur bir neçə saniyə sonra, Oflayn isə təxminən 12 saniyə sonra, telefonda şəbəkə yoxdursa 4 saniyə sonra görünür.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale ilə cütləşdirilmiş serverdə sessiya açıq olarkən Wi-Fi-ı söndürün və işə davam edin</string>

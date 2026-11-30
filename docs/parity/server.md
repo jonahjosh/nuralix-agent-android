@@ -1,10 +1,10 @@
 # Parity: server
 
-Module: `:server` (package `ai.opencode.server`, sub-packages `.model`, `.retry`, `.live`, `.internal`).
+Module: `:server` (package `ai.nuralix.agent.server`, sub-packages `.model`, `.retry`, `.live`, `.internal`).
 iOS folder: `OpenCode/Server/`, plus the server-facing Core files `ServerID.swift`,
 `ServerIDClient.swift`, the server-typed parts of `SharedKeys.swift`, and the `logSummary`
 extensions at the bottom of `AppLog.swift`. Paths below are relative to
-`server/src/main/kotlin/ai/opencode/server/`.
+`server/src/main/kotlin/ai/nuralix/agent/server/`.
 
 Status values: `todo`, `partial: <what is missing>`, `done`, `n/a: <reason and what it maps to>`.
 

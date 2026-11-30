@@ -61,7 +61,7 @@
     <string name="server_error_archiving_unsupported">Bu server arxivlashni qo‘llab-quvvatlamaydi. Kompyuteringizda OpenCode’ni yangilang.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode mahalliy tarmog‘ingizdagi qurilmalarga ulanishga ruxsati yo‘q. Sozlamalarda OpenCode uchun Yaqin-atrofdagi qurilmalar ruxsatini yoqing va qayta urinib ko‘ring.</string>
+    <string name="server_local_network_denied">Nuralix Agent mahalliy tarmog‘ingizdagi qurilmalarga ulanishga ruxsati yo‘q. Sozlamalarda Nuralix Agent uchun Yaqin-atrofdagi qurilmalar ruxsatini yoqing va qayta urinib ko‘ring.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Nomsiz sessiya</string>

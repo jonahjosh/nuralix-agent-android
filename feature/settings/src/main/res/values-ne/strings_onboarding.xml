@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">जोड्दै</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">यस कम्प्युटरको OpenCode सर्भरमा अर्को उपकरण जडान गर्नुहोस्।</string>
     <string name="settings_onboarding_desktop_pair_device">उपकरण जोड्नुहोस्</string>
-    <string name="settings_onboarding_desktop_pair_device_message">अर्को उपकरणको OpenCode एपबाट कोड स्क्यान गर्नुहोस् वा लिङ्क प्रतिलिपि गर्नुहोस्।</string>
+    <string name="settings_onboarding_desktop_pair_device_message">अर्को उपकरणको Nuralix Agent एपबाट कोड स्क्यान गर्नुहोस् वा लिङ्क प्रतिलिपि गर्नुहोस्।</string>
     <string name="settings_onboarding_desktop_copy_link">लिङ्क प्रतिलिपि गर्नुहोस्</string>
     <string name="settings_onboarding_desktop_pair_expires">4:52 मा म्याद सकिन्छ · नयाँ कोड</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">नयाँ</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nजहाँ पनि।</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode जहाँ पनि।</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nजहाँ पनि।</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent जहाँ पनि।</string>
     <string name="settings_onboarding_subhead">डेस्कबाट टाढै हुँदा पनि कार्य सुरु गर्नुहोस्, प्रश्नको उत्तर दिनुहोस् र परिवर्तनहरूको समीक्षा गर्नुहोस्।</string>
     <string name="settings_onboarding_instruction">कम्प्युटरमा OpenCode खोल्नुहोस् र सेटिङहरू → जोड्दै मा जानुहोस्।</string>
 

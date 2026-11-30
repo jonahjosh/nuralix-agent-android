@@ -73,7 +73,7 @@
     <string name="server_error_archiving_unsupported">Ta strežnik ne podpira arhiviranja. Posodobite OpenCode na svojem računalniku.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode nima dovoljenja za dostop do naprav v lokalnem omrežju. V nastavitvah za OpenCode omogoči Naprave v bližini in poskusi znova.</string>
+    <string name="server_local_network_denied">Nuralix Agent nima dovoljenja za dostop do naprav v lokalnem omrežju. V nastavitvah za Nuralix Agent omogoči Naprave v bližini in poskusi znova.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Seja brez naslova</string>

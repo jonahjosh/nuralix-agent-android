@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Сполучити з %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode перевірить %1$s і перейде на першу адресу, що відповість.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode сполучиться з %1$s і перейде до нього.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode перевірить %1$s і %2$s та перейде на першу адресу, що відповість.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode перевірить %1$s і %2$s та перейде на першу адресу, що відповість.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent перевірить %1$s і перейде на першу адресу, що відповість.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent сполучиться з %1$s і перейде до нього.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent перевірить %1$s і %2$s та перейде на першу адресу, що відповість.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent перевірить %1$s і %2$s та перейде на першу адресу, що відповість.</string>
     <string name="app_pairing_confirm_replaces">%1$s Збережені облікові дані для %2$s може бути замінено.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

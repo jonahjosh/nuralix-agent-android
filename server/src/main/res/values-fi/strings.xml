@@ -61,7 +61,7 @@
     <string name="server_error_archiving_unsupported">Tämä palvelin ei tue arkistointia. Päivitä OpenCode tietokoneellasi.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode ei saa muodostaa yhteyttä lähiverkon laitteisiin. Salli OpenCodelle lähellä olevien laitteiden käyttö asetuksissa ja yritä uudelleen.</string>
+    <string name="server_local_network_denied">Nuralix Agent ei saa muodostaa yhteyttä lähiverkon laitteisiin. Salli Nuralix Agentlle lähellä olevien laitteiden käyttö asetuksissa ja yritä uudelleen.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Nimetön istunto</string>

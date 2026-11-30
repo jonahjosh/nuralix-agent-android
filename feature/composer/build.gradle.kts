@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "ai.opencode.feature.composer"
+    namespace = "ai.nuralix.agent.feature.composer"
     // Robolectric resolves the Material Symbol drawables (ComposerFileChipTests measures the chip).
     testOptions.unitTests.isIncludeAndroidResources = true
 }

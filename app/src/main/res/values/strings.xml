@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">OpenCode</string>
+    <string name="app_name" translatable="false">Nuralix Agent</string>
 
     <!-- App alerts -->
     <string name="app_alert_share_failed_title">Couldn’t Add Shared Items</string>
@@ -73,10 +73,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Pair with %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode will try %1$s and switch to the first address that answers.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode will pair with %1$s and switch to it.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode will try %1$s and %2$s and switch to the first that answers.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode will try %1$s, and %2$s and switch to the first that answers.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent will try %1$s and switch to the first address that answers.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent will pair with %1$s and switch to it.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent will try %1$s and %2$s and switch to the first that answers.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent will try %1$s, and %2$s and switch to the first that answers.</string>
     <string name="app_pairing_confirm_replaces">%1$s Saved credentials for %2$s may be replaced.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

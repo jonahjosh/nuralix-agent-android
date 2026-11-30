@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "ai.opencode.core"
+    namespace = "ai.nuralix.agent.core"
     // Shared test support (TestIsolationGuard, eventually) for every module's unit tests.
     testFixtures { enable = true }
 }

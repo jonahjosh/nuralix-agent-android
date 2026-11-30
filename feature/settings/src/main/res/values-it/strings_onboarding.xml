@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Associazione</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Connetti un altro dispositivo al server OpenCode di questo computer.</string>
     <string name="settings_onboarding_desktop_pair_device">Associa un dispositivo</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Scansiona il codice con l\'app OpenCode su un altro dispositivo o copia il collegamento.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Scansiona il codice con l\'app Nuralix Agent su un altro dispositivo o copia il collegamento.</string>
     <string name="settings_onboarding_desktop_copy_link">Copia collegamento</string>
     <string name="settings_onboarding_desktop_pair_expires">Scade tra 4:52 · Nuovo codice</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Novità</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\novunque.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode ovunque.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\novunque.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent ovunque.</string>
     <string name="settings_onboarding_subhead">Avvia attività, rispondi alle domande e rivedi le modifiche anche lontano dalla scrivania.</string>
     <string name="settings_onboarding_instruction">Sul computer, apri OpenCode e vai su Impostazioni → Associazione.</string>
 

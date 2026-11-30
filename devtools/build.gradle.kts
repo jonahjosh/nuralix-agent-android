@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "ai.opencode.devtools"
+    namespace = "ai.nuralix.agent.devtools"
 }
 
 dependencies {

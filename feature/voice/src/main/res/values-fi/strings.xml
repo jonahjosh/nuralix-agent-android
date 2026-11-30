@@ -63,7 +63,7 @@
 
     <!-- Call notification -->
     <string name="voice_notification_channel_name">Puhelut</string>
-    <string name="voice_notification_channel_description">Käynnissä olevat OpenCode-puhelut</string>
+    <string name="voice_notification_channel_description">Käynnissä olevat Nuralix Agent-puhelut</string>
     <string name="voice_notification_connecting">Yhdistetään…</string>
     <string name="voice_notification_reconnecting">Yhdistetään uudelleen…</string>
     <string name="voice_notification_call_ended">Puhelu päättynyt</string>
@@ -110,14 +110,14 @@
     <string name="voice_key_source_server_row_title">Avain palvelimellasi</string>
     <string name="voice_key_source_phone_footer">Puheluissa käytetään omaa OpenAI- tai xAI-avaintasi.</string>
     <string name="voice_key_source_server_footer">Puheluissa käytetään palvelimesi %1$s-avainta.</string>
-    <string name="voice_key_source_opencode_footer">Puhelut laskutetaan OpenCode Console -työtililtäsi.</string>
+    <string name="voice_key_source_opencode_footer">Puhelut laskutetaa OpenCode Console -työtililtäsi.</string>
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Ota käyttöön tässä puhelimessa</string>
     <string name="voice_fix_choose_provider">Valitse palveluntarjoaja</string>
     <string name="voice_fix_update_opencode">Päivitä OpenCode</string>
-    <string name="voice_diagnosis_needs_update">%1$s tarvitsee uudemman OpenCode-version äänipuheluihin.</string>
-    <string name="voice_diagnosis_your_server_needs_update">Palvelimesi tarvitsee uudemman OpenCode-version äänipuheluihin.</string>
+    <string name="voice_diagnosis_needs_update">%1$s tarvitsee uudemma OpenCode-version äänipuheluihin.</string>
+    <string name="voice_diagnosis_your_server_needs_update">Palvelimesi tarvitsee uudemma OpenCode-version äänipuheluihin.</string>
     <string name="voice_diagnosis_no_key">Kohteesta %1$s puuttuu äänipuhelujen avain.</string>
     <string name="voice_diagnosis_your_server_no_key">Palvelimeltasi puuttuu äänipuhelujen avain.</string>
     <string name="voice_diagnosis_unreachable">Kohteeseen %1$s ei saatu yhteyttä.</string>
@@ -131,7 +131,7 @@
     <string name="voice_error_microphone_denied">Salli mikrofonin käyttö asetuksissa, jotta voit puhua istunnollesi.</string>
     <string name="voice_error_audio_format_unavailable">Äänilaitteen äänimuotoa ei tueta.</string>
     <string name="voice_error_audio_engine_rejected">Puheluäänen käynnistys epäonnistui. Yritä hetken kuluttua uudelleen.</string>
-    <string name="voice_error_server_unsupported">Tämä palvelin tarvitsee uudemman OpenCode-version äänipuheluihin</string>
+    <string name="voice_error_server_unsupported">Tämä palvelin tarvitsee uudemma OpenCode-version äänipuheluihin</string>
     <string name="voice_error_invalid_server_url">Äänipuhelun aloitus epäonnistui: anna kelvollinen palvelimen HTTP- tai HTTPS-URL.</string>
     <string name="voice_error_invalid_response">Äänipuhelun aloitus epäonnistui: palvelin palautti virheellisen vastauksen.</string>
     <string name="voice_error_start_voice_detail">Äänipuhelun aloitus epäonnistui: %1$s</string>

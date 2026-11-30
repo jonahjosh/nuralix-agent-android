@@ -54,7 +54,7 @@
     <string name="settings_notifications_level_all">Бүх зүйл</string>
     <string name="settings_notifications_level_attention">Зөвхөн миний оролцоо хэрэгтэй үед</string>
     <string name="settings_notifications_off_footer">Сесс дуусах, асуулт асуух эсвэл зөвшөөрөл хэрэгтэй үед мэдэгдэл авна.</string>
-    <string name="settings_notifications_blocked_footer">Android-ын тохиргоонд OpenCode-ийн мэдэгдэл унтраалттай байна.</string>
+    <string name="settings_notifications_blocked_footer">Android-ын тохиргоонд Nuralix Agent-ийн мэдэгдэл унтраалттай байна.</string>
     <string name="settings_notifications_unsupported_footer">Энэ сервер мэдэгдэл дэмждэггүй. Компьютер дээрээ OpenCode-ийг шинэчилнэ үү.</string>
     <string name="settings_notifications_open_android_settings">Android тохиргоог нээх</string>
 
@@ -78,9 +78,9 @@
     <!-- Voice › Delegator -->
     <string name="settings_delegator_title">Ажил хуваарилагч</string>
     <string name="settings_delegator_other_server_note">“%1$s” өөр сервер дээр байна. Энэ серверээс сонгох эсвэл серверээ солино уу.</string>
-    <string name="settings_delegator_mode_footer">Суурилуулсан горим нь сессгүйгээр OpenAI дээр ажиллана. OpenCode сесс нь таны сервер дээрх сесс дотор ажиллана.</string>
+    <string name="settings_delegator_mode_footer">Суурилуулсан горим нь сессгүйгээр OpenAI дээр ажиллана. Nuralix Agent сесс нь таны сервер дээрх сесс дотор ажиллана.</string>
     <string name="settings_delegator_built_in">Суурилуулсан</string>
-    <string name="settings_delegator_opencode_session">OpenCode сесс</string>
+    <string name="settings_delegator_opencode_session">Nuralix Agent сесс</string>
     <string name="settings_delegator_target_header">Ашиглах сесс</string>
     <string name="settings_delegator_target_footer">Автомат горим энэ серверийн “Voice” сессийг ашиглана. Харж буй сесс горим дэлгэц дээрх сессийг ашиглана.</string>
     <string name="settings_delegator_automatic">Автомат</string>

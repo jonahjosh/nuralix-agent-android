@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">จับคู่กับ %1$s ไหม?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode จะลอง %1$s แล้วสลับไปยังที่อยู่แรกที่ตอบกลับ</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode จะจับคู่กับ %1$s แล้วสลับไปใช้</string>
-    <string name="app_pairing_confirm_try_two">OpenCode จะลอง %1$s และ %2$s แล้วสลับไปยังที่อยู่แรกที่ตอบกลับ</string>
-    <string name="app_pairing_confirm_try_many">OpenCode จะลอง %1$s และ %2$s แล้วสลับไปยังที่อยู่แรกที่ตอบกลับ</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent จะลอง %1$s แล้วสลับไปยังที่อยู่แรกที่ตอบกลับ</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent จะจับคู่กับ %1$s แล้วสลับไปใช้</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent จะลอง %1$s และ %2$s แล้วสลับไปยังที่อยู่แรกที่ตอบกลับ</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent จะลอง %1$s และ %2$s แล้วสลับไปยังที่อยู่แรกที่ตอบกลับ</string>
     <string name="app_pairing_confirm_replaces">%1$s ข้อมูลเข้าสู่ระบบที่บันทึกไว้สำหรับ %2$s อาจถูกแทนที่</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

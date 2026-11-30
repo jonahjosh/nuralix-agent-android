@@ -13,7 +13,7 @@
     <string name="settings_onboarding_command_copy_description">Salin %1$s</string>
 
     <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Kode pemasangan OpenCode di laptop, dan kamera ponsel yang memindainya</string>
+    <string name="settings_onboarding_scene_pairing_description">Kode pemasanga OpenCode di laptop, dan kamera ponsel yang memindainya</string>
     <string name="settings_onboarding_scene_story_description">Seseorang mendiktekan tugas lewat ponsel, OpenCode mengerjakannya di laptop dan mengambil tangkapan layar, lalu mengirimkannya ke ponsel</string>
 
     <!-- Onboarding: Welcome scene, mock website -->
@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Memasangkan</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Hubungkan perangkat lain ke server OpenCode di komputer ini.</string>
     <string name="settings_onboarding_desktop_pair_device">Pasangkan perangkat</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Pindai kode dengan aplikasi OpenCode di perangkat lain, atau salin tautannya.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Pindai kode dengan aplikasi Nuralix Agent di perangkat lain, atau salin tautannya.</string>
     <string name="settings_onboarding_desktop_copy_link">Salin tautan</string>
     <string name="settings_onboarding_desktop_pair_expires">Kedaluwarsa dalam 4:52 · Kode baru</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Baru</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\ndi mana saja.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode di mana saja.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\ndi mana saja.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent di mana saja.</string>
     <string name="settings_onboarding_subhead">Mulai tugas, jawab pertanyaan, dan tinjau perubahan tanpa harus di depan komputer.</string>
     <string name="settings_onboarding_instruction">Di komputer, buka OpenCode lalu pilih Pengaturan → Memasangkan.</string>
 

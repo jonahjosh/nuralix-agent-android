@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">በማጣመር ላይ</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">ሌላ መሣሪያ ከዚህ ኮምፒውተር የOpenCode አገልጋይ ጋር ያገናኙ።</string>
     <string name="settings_onboarding_desktop_pair_device">መሣሪያ አጣምር</string>
-    <string name="settings_onboarding_desktop_pair_device_message">በሌላ መሣሪያ ላይ ባለው የOpenCode መተግበሪያ ኮዱን ይቃኙ፣ ወይም አገናኙን ኮፒ ያድርጉ።</string>
+    <string name="settings_onboarding_desktop_pair_device_message">በሌላ መሣሪያ ላይ ባለው የNuralix Agent መተግበሪያ ኮዱን ይቃኙ፣ ወይም አገናኙን ኮፒ ያድርጉ።</string>
     <string name="settings_onboarding_desktop_copy_link">መገልበጥ አገናኝ</string>
     <string name="settings_onboarding_desktop_pair_expires">በ4:52 ያበቃል · አዲስ ኮድ</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">አዲስ</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nበሁሉም ቦታ።</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode በሁሉም ቦታ።</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nበሁሉም ቦታ።</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent በሁሉም ቦታ።</string>
     <string name="settings_onboarding_subhead">ከጠረጴዛዎ ርቀው ተግባሮችን ይጀምሩ፣ ጥያቄዎችን ይመልሱ፣ ለውጦችን ይገምግሙ።</string>
     <string name="settings_onboarding_instruction">በኮምፒውተርዎ ላይ OpenCode ከፍተው ወደ ቅንብሮች → በማጣመር ላይ ይሂዱ።</string>
 

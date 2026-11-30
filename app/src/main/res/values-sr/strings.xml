@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Упарити са %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode ће испробати %1$s и прећи на прву адресу која одговори.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode ће се упарити са %1$s и прећи на њега.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode ће испробати %1$s и %2$s и прећи на прву адресу која одговори.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode ће испробати %1$s и %2$s и прећи на прву адресу која одговори.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent ће испробати %1$s и прећи на прву адресу која одговори.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent ће се упарити са %1$s и прећи на њега.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent ће испробати %1$s и %2$s и прећи на прву адресу која одговори.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent ће испробати %1$s и %2$s и прећи на прву адресу која одговори.</string>
     <string name="app_pairing_confirm_replaces">%1$s Сачувани подаци за пријаву за %2$s могу бити замењени.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

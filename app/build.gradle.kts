@@ -11,9 +11,9 @@ val appLanguages = listOf(
 )
 
 android {
-    namespace = "ai.opencode.app"
+    namespace = "ai.nuralix.agent.app"
     defaultConfig {
-        applicationId = "ai.opencode.mobilecode"
+        applicationId = "ai.nuralix.agent"
         // CI stamps builds so testers can tell them apart: the version code (each build installs
         // over the last), the release's version (OC_VERSION_NAME) for releases, else the short
         // commit SHA in the name.
@@ -22,7 +22,6 @@ android {
             ?: ("0.1.0" + (providers.environmentVariable("OC_VERSION_SUFFIX").orNull?.let { "-$it" } ?: ""))
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
-    // The release bundle is built unsigned; release.yml signs it with the Play upload key.
     buildTypes {
         debug {
             applicationIdSuffix = ".debug"

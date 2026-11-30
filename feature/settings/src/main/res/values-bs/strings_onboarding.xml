@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Uparivanje</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Poveži drugi uređaj s OpenCode serverom na ovom računaru.</string>
     <string name="settings_onboarding_desktop_pair_device">Upari uređaj</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skeniraj kod aplikacijom OpenCode na drugom uređaju ili kopiraj link.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Skeniraj kod aplikacijom Nuralix Agent na drugom uređaju ili kopiraj link.</string>
     <string name="settings_onboarding_desktop_copy_link">Kopiraj link</string>
     <string name="settings_onboarding_desktop_pair_expires">Ističe za 4:52 · Novi kod</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Novo</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nbilo gdje.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode bilo gdje.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nbilo gdje.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent bilo gdje.</string>
     <string name="settings_onboarding_subhead">Pokreći zadatke, odgovaraj na pitanja i pregledaj promjene i kad nisi za računarom.</string>
     <string name="settings_onboarding_instruction">Na računaru otvori OpenCode i idi na Postavke → Uparivanje.</string>
 

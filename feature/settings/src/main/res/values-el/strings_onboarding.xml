@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Ζευγοποίηση</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Συνδέστε άλλη συσκευή στον διακομιστή OpenCode αυτού του υπολογιστή.</string>
     <string name="settings_onboarding_desktop_pair_device">Ζευγοποίηση συσκευής</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Σαρώστε τον κωδικό με την εφαρμογή OpenCode σε άλλη συσκευή ή αντιγράψτε τον σύνδεσμο.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Σαρώστε τον κωδικό με την εφαρμογή Nuralix Agent σε άλλη συσκευή ή αντιγράψτε τον σύνδεσμο.</string>
     <string name="settings_onboarding_desktop_copy_link">Αντιγραφή συνδέσμου</string>
     <string name="settings_onboarding_desktop_pair_expires">Λήγει σε 4:52 · Νέος κωδικός</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Νέο</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nπαντού.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode παντού.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nπαντού.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent παντού.</string>
     <string name="settings_onboarding_subhead">Ξεκινήστε εργασίες, απαντήστε σε ερωτήσεις και ελέγξτε αλλαγές μακριά από το γραφείο σας.</string>
     <string name="settings_onboarding_instruction">Στον υπολογιστή σας, ανοίξτε το OpenCode και πηγαίνετε στις Ρυθμίσεις → Ζευγοποίηση.</string>
 

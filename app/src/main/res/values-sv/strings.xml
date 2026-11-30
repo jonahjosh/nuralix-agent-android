@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Para ihop med %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode provar %1$s och växlar till den första adressen som svarar.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode parar ihop med %1$s och växlar dit.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode provar %1$s och %2$s och växlar till den första som svarar.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode provar %1$s och %2$s och växlar till den första som svarar.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent provar %1$s och växlar till den första adressen som svarar.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent parar ihop med %1$s och växlar dit.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent provar %1$s och %2$s och växlar till den första som svarar.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent provar %1$s och %2$s och växlar till den första som svarar.</string>
     <string name="app_pairing_confirm_replaces">%1$s Sparade inloggningsuppgifter för %2$s kan ersättas.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

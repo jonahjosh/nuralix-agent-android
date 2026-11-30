@@ -67,7 +67,7 @@
     <string name="server_error_archiving_unsupported">Acest server nu acceptă arhivarea. Actualizează OpenCode pe computerul tău.</string>
 
     <!-- LocalNetworkPermission.kt -->
-    <string name="server_local_network_denied">OpenCode nu are permisiunea să acceseze dispozitivele din rețeaua locală. Activează Dispozitive din apropiere pentru OpenCode în Setări, apoi încearcă din nou.</string>
+    <string name="server_local_network_denied">Nuralix Agent nu are permisiunea să acceseze dispozitivele din rețeaua locală. Activează Dispozitive din apropiere pentru Nuralix Agent în Setări, apoi încearcă din nou.</string>
 
     <!-- SessionTitle.kt -->
     <string name="server_session_title_untitled">Sesiune fără titlu</string>

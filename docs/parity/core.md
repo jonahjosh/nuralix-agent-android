@@ -60,7 +60,7 @@ Status values: `todo`, `partial: <what is missing>`, `done`, `n/a: <reason and w
 ## Tests
 
 Ported from iOS `OpenCodeTests/` into `core/src/test` (JVM, same names). Shared fixtures:
-`core/src/testFixtures` (`ai.opencode.core.testing`: `TestIsolationGuard`, `TestIsolationRule`,
+`core/src/testFixtures` (`ai.nuralix.agent.core.testing`: `TestIsolationGuard`, `TestIsolationRule`,
 `eventually`); see AGENTS.md "Tests". Under unit tests `DependencyValues.root` resolves test values
 (`isProcessTesting`) and the guard resets it after each test.
 

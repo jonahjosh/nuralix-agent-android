@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Vols aparellar-te amb %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode provarà %1$s i es connectarà a la primera adreça que respongui.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode s\'aparellarà amb %1$s i s\'hi connectarà.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode provarà %1$s i %2$s i es connectarà a la primera adreça que respongui.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode provarà %1$s i %2$s i es connectarà a la primera adreça que respongui.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent provarà %1$s i es connectarà a la primera adreça que respongui.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent s\'aparellarà amb %1$s i s\'hi connectarà.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent provarà %1$s i %2$s i es connectarà a la primera adreça que respongui.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent provarà %1$s i %2$s i es connectarà a la primera adreça que respongui.</string>
     <string name="app_pairing_confirm_replaces">%1$s Les credencials desades per a %2$s es podrien substituir.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

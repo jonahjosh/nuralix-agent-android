@@ -9,7 +9,7 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <application>
-        <service android:name="ai.opencode.feature.voice.VoiceCallService"
+        <service android:name="ai.nuralix.agent.feature.voice.VoiceCallService"
             android:exported="false" android:foregroundServiceType="microphone" />
     </application>
 </manifest>

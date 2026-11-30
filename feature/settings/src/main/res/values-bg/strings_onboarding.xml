@@ -39,7 +39,7 @@
     <string name="settings_onboarding_desktop_pairing_title">Сдвояване</string>
     <string name="settings_onboarding_desktop_pairing_subtitle">Свържете друго устройство към OpenCode сървъра на този компютър.</string>
     <string name="settings_onboarding_desktop_pair_device">Сдвояване на устройство</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Сканирайте кода с приложението OpenCode на друго устройство или копирайте връзката.</string>
+    <string name="settings_onboarding_desktop_pair_device_message">Сканирайте кода с приложението Nuralix Agent на друго устройство или копирайте връзката.</string>
     <string name="settings_onboarding_desktop_copy_link">Копиране на връзката</string>
     <string name="settings_onboarding_desktop_pair_expires">Изтича след 4:52 · Нов код</string>
 
@@ -58,8 +58,8 @@
     <string name="settings_whatsnew_new_state">Ново</string>
 
     <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nнавсякъде.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode навсякъде.</string>
+    <string name="settings_onboarding_headline">Nuralix Agent\nнавсякъде.</string>
+    <string name="settings_onboarding_headline_spoken">Nuralix Agent навсякъде.</string>
     <string name="settings_onboarding_subhead">Стартирайте задачи, отговаряйте на въпроси и преглеждайте промени, дори далеч от компютъра.</string>
     <string name="settings_onboarding_instruction">На компютъра си отворете OpenCode и отидете в Настройки → Сдвояване.</string>
 

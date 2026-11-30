@@ -71,10 +71,10 @@
 
     <!-- Pairing confirmation (AppFeature.PendingPairing) -->
     <string name="app_pairing_confirm_title">Sparować z %1$s?</string>
-    <string name="app_pairing_confirm_try_one">OpenCode sprawdzi %1$s i przełączy się na pierwszy adres, który odpowie.</string>
-    <string name="app_pairing_confirm_pair_one">OpenCode sparuje się z %1$s i przełączy się na ten serwer.</string>
-    <string name="app_pairing_confirm_try_two">OpenCode sprawdzi %1$s i %2$s i przełączy się na pierwszy adres, który odpowie.</string>
-    <string name="app_pairing_confirm_try_many">OpenCode sprawdzi %1$s i %2$s i przełączy się na pierwszy adres, który odpowie.</string>
+    <string name="app_pairing_confirm_try_one">Nuralix Agent sprawdzi %1$s i przełączy się na pierwszy adres, który odpowie.</string>
+    <string name="app_pairing_confirm_pair_one">Nuralix Agent sparuje się z %1$s i przełączy się na ten serwer.</string>
+    <string name="app_pairing_confirm_try_two">Nuralix Agent sprawdzi %1$s i %2$s i przełączy się na pierwszy adres, który odpowie.</string>
+    <string name="app_pairing_confirm_try_many">Nuralix Agent sprawdzi %1$s i %2$s i przełączy się na pierwszy adres, który odpowie.</string>
     <string name="app_pairing_confirm_replaces">%1$s Zapisane dane logowania do %2$s mogą zostać zastąpione.</string>
 
     <!-- Connection error (AppFeature.FailureContext, AppView) -->

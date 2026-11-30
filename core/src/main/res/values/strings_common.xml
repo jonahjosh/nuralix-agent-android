@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Words every module uses. Read them from another module with `import ai.opencode.core.R as CoreR`. -->
+<!-- Words every module uses. Read them from another module with `import ai.nuralix.agent.core.R as CoreR`. -->
 <resources>
     <string name="common_add">Add</string>
     <string name="common_back">Back</string>

@@ -20,7 +20,7 @@ fi
 ADB="$ANDROID_HOME/platform-tools/adb"
 EMULATOR="$ANDROID_HOME/emulator/emulator"
 AVD=OpenCode_API_36
-APP_ID=ai.opencode.mobilecode.debug
+APP_ID=ai.nuralix.agent.mobilecode.debug
 
 command=${1:-}
 case "$command" in
@@ -65,7 +65,7 @@ case "$command" in
     port=${2:-5554}
     ./gradlew :app:assembleDebug
     "$ADB" -s "emulator-$port" install -r -t app/build/outputs/apk/debug/app-debug.apk
-    "$ADB" -s "emulator-$port" shell am start -W -n "$APP_ID/ai.opencode.app.MainActivity"
+    "$ADB" -s "emulator-$port" shell am start -W -n "$APP_ID/ai.nuralix.agent.app.MainActivity"
     ;;
   shot)
     file=${2:?usage: emu.sh shot <file.png> [port]}
