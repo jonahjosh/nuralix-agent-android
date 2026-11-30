@@ -49,3 +49,39 @@ jobs:
 
           echo '--- signature ---'
           "$build_tools/apksigner" verify --verbose --print-certs "$apk"
+
+          echo '--- full manifest ---'
+          "$build_tools/aapt2" dump xmltree --file AndroidManifest.xml "$apk"
+
+  emulator:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Download the published APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p dist
+          gh release download nuralix-latest --repo "$GITHUB_REPOSITORY" --pattern 'Nuralix-Agent-Android-universal.apk' --dir dist
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Install and launch on Android 12
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 31
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-snapshot -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect
+          script: |
+            set -x
+            adb install -r dist/Nuralix-Agent-Android-universal.apk
+            adb shell pm list packages | grep ai.nuralix.agent
+            adb shell am start -W -n ai.nuralix.agent/ai.nuralix.agent.app.MainActivity
+            sleep 15
+            adb shell dumpsys activity activities | grep -E 'mResumedActivity|ai.nuralix.agent' | head -20
