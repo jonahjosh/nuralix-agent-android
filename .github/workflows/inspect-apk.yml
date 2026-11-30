@@ -1,0 +1,51 @@
+# Prints everything needed to diagnose a sideload failure without downloading the
+# 70 MB APK onto a phone: manifest, SDK levels, ABIs, signature schemes and cert.
+# Run it from Actions > Inspect APK > Run workflow.
+name: Inspect APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Download the published APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p dist
+          gh release download nuralix-latest --pattern 'Nuralix-Agent-Android-universal.apk' --dir dist
+          ls -l dist
+
+      - name: Inspect the APK
+        run: |
+          set -euxo pipefail
+          apk=dist/Nuralix-Agent-Android-universal.apk
+          sha256sum "$apk"
+          echo '--- zip entries (first 40) ---'
+          unzip -l "$apk" | head -40
+          echo '--- ABIs ---'
+          unzip -Z1 "$apk" | grep '^lib/' | cut -d/ -f2 | sort -u || true
+          echo '--- signing files ---'
+          unzip -Z1 "$apk" | grep '^META-INF/' | sort || true
+
+          build_tools=$(ls -d "$ANDROID_HOME"/build-tools/* 2>/dev/null | sort -V | tail -1 || true)
+          if [ -z "$build_tools" ]; then
+            yes | sdkmanager "build-tools;34.0.0" > /dev/null
+            build_tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          fi
+          echo "Using $build_tools"
+
+          echo '--- badging ---'
+          "$build_tools/aapt2" dump badging "$apk"
+
+          echo '--- manifest ---'
+          "$build_tools/aapt2" dump xmltree --file AndroidManifest.xml "$apk" | head -120
+
+          echo '--- signature ---'
+          "$build_tools/apksigner" verify --verbose --print-certs "$apk"
