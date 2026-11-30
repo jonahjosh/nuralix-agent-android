@@ -1,15 +1,13 @@
-# OpenCode Android: agent rules
+# Nuralix Agent for Android: agent rules
 
 <!-- tallow -->
 
-The OpenCode app for Android (Kotlin, Jetpack Compose, Material 3 Expressive).
-Lives at github.com/anomalyco/opencode-android. Work goes on a feature branch → squash-merged PR
-into `dev`, the default branch.
-CI (`.github/workflows/ci.yml`) runs `scripts/check.sh` on every PR and push to `dev`; a push to
-`dev` also publishes the debug APK as the `dev-latest` pre-release.
-`.github/workflows/release.yml` releases `dev` to Google Play at noon and 6 p.m. Central; run it
-by hand to release sooner (`gh workflow run release.yml --ref dev -f bump=patch`). Changes under
-`.github/` need Dax's review ([docs/releasing.md](docs/releasing.md)).
+Nuralix Agent is a rebranded fork of the OpenCode Android app (Kotlin, Jetpack Compose, Material 3
+Expressive), with Android 10 (API 29) support added back. The upstream project lives at
+github.com/anomalyco/opencode-android; this fork develops on `main`.
+`.github/workflows/build.yml` builds debug and release APKs on every push to `main` and on demand;
+the release APK is published as the rolling `nuralix-latest` pre-release. It also runs the unit
+tests. There is no Google Play publishing in this fork ([docs/releasing.md](docs/releasing.md)).
 
 ## The iOS app is a reference
 
@@ -58,7 +56,7 @@ by hand to release sooner (`gh workflow run release.yml --ref dev -f bump=patch`
   keyboard stays up. Don't port iOS's glass surface, hold-to-open or slide-to-choose, or `TouchRecovery`;
   its rows, order, haptics and keyboard hand-back still follow iOS.
 
-## Modules (fixed; never edit `settings.gradle.kts`)
+## Modules (fixed; don't add or remove modules in `settings.gradle.kts`)
 
 | Module | Ports (iOS) | Depends on |
 | --- | --- | --- |
@@ -83,7 +81,7 @@ already wired by its parent; keep those names.
 
 ## Architecture (mirrors the iOS rules in its `docs/architecture.md`)
 
-- **Store (`ai.opencode.core.store`)** is TCA as iOS uses it: `Reducer<S, A>.reduce(state, action)
+- **Store (`ai.nuralix.agent.core.store`)** is TCA as iOS uses it: `Reducer<S, A>.reduce(state, action)
   → Reduced(state, effect)`; `Effect.none/run/send/merge/concatenate`, `.cancellable(id,
   cancelInFlight)`, `Effect.cancel(id)`, `.debounce`; `scope`, `combine`, `ifLet` (presentation,
   `PresentationAction`, cancels child effects on dismissal), `forEach`, `onChange`; `Store`,
@@ -93,13 +91,13 @@ already wired by its parent; keep those names.
   reducers.
 - **Plain objects** (not reducers) own per-frame motion, audio meters, scroll physics and byte
   batching (`EventBatcher`), sending reducers coarse semantic events or bounded batches.
-- **Dependencies (`ai.opencode.core.dependencies`)**: every service is a client with a
+- **Dependencies (`ai.nuralix.agent.core.dependencies`)**: every service is a client with a
   `companion object Key : DependencyKey<T>` (`liveValue`, inert `testValue`), read with
   `dependency(Key)` / `by Dependency(Key)`, overridden with `withDependencies {}` or
   `TestStore(..) { this[Key] = .. }`. No business singletons; a process-wide instance stays
   private behind its key. Hot loops resolve a client once. Time/IDs come from `Clock`,
   `DateClient`, `UuidClient`; Android `Context` from `AppContext` (live values only).
-- **Shared keys (`ai.opencode.core.sharing`)**: `shared(SharedKeys.x)` → `Shared<T>`
+- **Shared keys (`ai.nuralix.agent.core.sharing`)**: `shared(SharedKeys.x)` → `Shared<T>`
   (`.value`, `.flow`, `.set`, `.update`). Same names and defaults as iOS `SharedKeys.swift`.
   Mutate only from reducers, only when the value changes. Secrets use `SharedKey.keychain`.
 - **Server**: every request goes through `OpenCodeClient` + `NetworkRetry` (one retry layer).
@@ -117,7 +115,7 @@ already wired by its parent; keep those names.
 - Haptics: one vocabulary (`Haptic.tap, selection, confirm, cancel, threshold, snap, attention,
   success, warning, error`), played through `HapticsClient` (reducers) or `HapticEffect`
   (composables). Same rules as iOS (answer the press; navigation and closing stay quiet).
-- Design system (`ai.opencode.core.ui`, `ai.opencode.core.motion`; details in
+- Design system (`ai.nuralix.agent.core.ui`, `ai.nuralix.agent.core.motion`; details in
   `docs/parity/core-ui.md`): wrap roots in `OpenCodeAppTheme {}`; iOS semantic colours via
   `OpenCodeTheme.colors.*` (`border` follows high contrast), M3 roles via
   `MaterialTheme.colorScheme`; text styles under iOS names via `OpenCodeTextStyles.*` (desktop
@@ -137,8 +135,8 @@ already wired by its parent; keep those names.
   with names prefixed by the module (`composer_`, `session_`, …) because resource names are
   global. Shared words (Cancel, Done, …) are `common_*` in
   `core/src/main/res/values/strings_common.xml`, read elsewhere as `CoreR.string.common_cancel`
-  (`import ai.opencode.core.R as CoreR`). Composables read text with `stringResource`; reducers,
-  models, enums and errors use `localized(R.string.x)` / `localizedPlural` (`ai.opencode.core.strings`),
+  (`import ai.nuralix.agent.core.R as CoreR`). Composables read text with `stringResource`; reducers,
+  models, enums and errors use `localized(R.string.x)` / `localizedPlural` (`ai.nuralix.agent.core.strings`),
   called in a function or `get()`, never in a `const val`, a top-level `val` or an enum
   constructor argument. One resource per sentence with positional placeholders (`%1$s`), never
   joined pieces; counts use `<plurals>`. Never compare, store or send translated text. Logs,
@@ -225,8 +223,8 @@ Add a new library only with a one-line justification here.
 
 ## Commits
 
-- Commit every completed, verified change on a feature branch and open a PR into `dev` (never
-  commit to `dev` directly), one coherent change per commit. The message says what changed,
+- Commit every completed, verified change on a feature branch and open a PR into `main` (never
+  commit to `main` directly), one coherent change per commit. The message says what changed,
   why, and what was verified (commands run, emulator checks); call out removed or replaced
   behaviour.
 - PRs that change visuals should include videos or images of the change.
@@ -247,12 +245,12 @@ Add a new library only with a one-line justification here.
   `testValue`s, so even code outside a `TestStore` never reaches live storage or the network.
   Shared test support lives in Gradle test fixtures; feature modules get it through the
   convention plugin, `:core`/`:server` through their own `testFixtures`:
-  - `ai.opencode.core.testing` (`:core` fixtures): `TestIsolationRule` (`@get:Rule val
+  - `ai.nuralix.agent.core.testing` (`:core` fixtures): `TestIsolationRule` (`@get:Rule val
     isolation = TestIsolationRule()`) fails a test that leaks process-wide state
     (`AnimationTimeScale.shared`, `TuningStore.shared`, shared keys written through the root,
     open `WireFixture`s, blocked network) and resets it; `TestIsolationGuard` (probes,
     `capturingViolations`, `Plugin`s via `META-INF/services`); `eventually { }`.
-  - `ai.opencode.server.testing` (`:server` fixtures): `WireFixture` (iOS `WireFixture`: scripted
+  - `ai.nuralix.agent.server.testing` (`:server` fixtures): `WireFixture` (iOS `WireFixture`: scripted
     replies for a unique `wire-<uuid>.invalid` host, captured requests). Every
     `OpenCodeTransport.testValue` pool runs behind `TestNetworkBlock`: fixture hosts are answered,
     loopback (`MockWebServer`) passes, anything else fails as an unreachable host and is reported.

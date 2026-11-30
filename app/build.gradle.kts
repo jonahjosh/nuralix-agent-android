@@ -27,6 +27,9 @@ android {
             applicationIdSuffix = ".debug"
         }
         release {
+            // Sideload releases reuse the debug key so they install without a Play upload key.
+            // The build workflow caches that key, so successive builds keep the same signature.
+            signingConfig = signingConfigs.getByName("debug")
             // R8 is what makes Compose fast in release: it strips the debug-only paths, inlines
             // and devirtualises the runtime. Libraries ship their own keep rules;
             // proguard-rules.pro holds workarounds.
