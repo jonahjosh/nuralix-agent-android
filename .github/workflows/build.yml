@@ -61,7 +61,7 @@ jobs:
 
       - name: Run unit tests
         continue-on-error: true
-        run: ./gradlew testDebugUnitTest --stacktrace
+        run: ./gradlew testDebugUnitTest --continue --stacktrace
 
       - name: Collect APKs
         if: always()

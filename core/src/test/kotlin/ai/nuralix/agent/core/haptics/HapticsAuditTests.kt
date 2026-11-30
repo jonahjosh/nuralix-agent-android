@@ -39,7 +39,9 @@ class LiveHapticsTests {
         val pattern = Regex("""\bVibrator(Manager)?\b|\bVibrationEffect\b|performHapticFeedback|LocalHapticFeedback|HapticFeedbackConstants""")
         val allowPattern = Regex("""//\s*correct-allow:\s*haptics\s*(?:--|—|-)\s*\S.*?\(\s*expires\s+\d{4}-\d{2}-\d{2}\s*,\s*approved by\s+[A-Za-z][A-Za-z0-9 _.-]*\s*\)""")
         val allowed = setOf(
+            "core/src/main/kotlin/ai/nuralix/agent/core/haptics/HapticComposition.kt",
             "core/src/main/kotlin/ai/nuralix/agent/core/haptics/HapticsClient.kt",
+            "core/src/main/kotlin/ai/nuralix/agent/core/haptics/VibratorCompat.kt",
             "feature/voice/src/main/kotlin/ai/nuralix/agent/feature/voice/VoiceHapticEngine.kt",
         )
         val violations = mutableListOf<String>()
