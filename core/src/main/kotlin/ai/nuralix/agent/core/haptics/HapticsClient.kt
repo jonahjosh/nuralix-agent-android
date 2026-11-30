@@ -10,6 +10,7 @@ import android.media.AudioManager
 import android.content.Context
 import android.os.Build
 import android.os.VibrationEffect
+import android.os.VibrationEffect.Composition
 import android.os.Vibrator
 import android.provider.Settings
 import androidx.compose.runtime.Composable
