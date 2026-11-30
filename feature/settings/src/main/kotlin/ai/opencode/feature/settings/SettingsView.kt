@@ -1,6 +1,7 @@
 package ai.opencode.feature.settings
 
 import ai.opencode.core.R as CoreR
+import android.os.Build
 import ai.opencode.core.experiments.ExperimentalFeature
 import ai.opencode.core.experiments.key
 import ai.opencode.core.motion.MotionPhase
@@ -298,9 +299,11 @@ private fun SettingsRootPage(store: SettingsStore) {
                 SettingsRow(stringResource(R.string.settings_appearance_title), "paintpalette.fill", SettingsTint.Purple, modifier = returnFocus.on(SettingsPage.Appearance)) {
                     push(SettingsPage.Appearance)
                 }
-                SettingsDivider(inset = true)
-                SettingsRow(stringResource(R.string.settings_language_title), "globe", SettingsTint.Blue, modifier = returnFocus.on(SettingsPage.Language)) {
-                    push(SettingsPage.Language)
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                    SettingsDivider(inset = true)
+                    SettingsRow(stringResource(R.string.settings_language_title), "globe", SettingsTint.Blue, modifier = returnFocus.on(SettingsPage.Language)) {
+                        push(SettingsPage.Language)
+                    }
                 }
                 SettingsDivider(inset = true)
                 SettingsRow(stringResource(R.string.settings_sessions_title), "bubble.left.fill", SettingsTint.Blue, modifier = returnFocus.on(SettingsPage.Sessions)) { push(SettingsPage.Sessions) }

@@ -4,6 +4,7 @@ import ai.opencode.core.motion.rememberReduceMotion
 import ai.opencode.core.sharing.FileDirectory
 import ai.opencode.core.sharing.SharedKey
 import ai.opencode.core.sharing.shared
+import ai.opencode.core.ui.OpenCodeBackHandler
 import ai.opencode.core.ui.OpenCodeButtonMenu
 import ai.opencode.core.ui.OpenCodeIcon
 import ai.opencode.core.ui.OpenCodeIconSize
@@ -16,8 +17,6 @@ import ai.opencode.feature.composer.plusmenu.findActivity
 import ai.opencode.server.model.AgentDisplayName
 import ai.opencode.server.model.OpenCodeAutocompleteAgent
 import android.os.SystemClock
-import android.window.OnBackInvokedCallback
-import android.window.OnBackInvokedDispatcher
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -224,14 +223,7 @@ private fun AgentMenuRow(
 // The menu's popup doesn't take focus, so back goes to the activity; overlay priority runs it before the keyboard's.
 @Composable
 private fun AgentMenuBackHandler(enabled: Boolean, onBack: () -> Unit) {
-    val activity = LocalContext.current.findActivity() ?: return
-    val currentOnBack by rememberUpdatedState(onBack)
-    DisposableEffect(activity, enabled) {
-        if (!enabled) return@DisposableEffect onDispose { }
-        val callback = OnBackInvokedCallback { currentOnBack() }
-        activity.onBackInvokedDispatcher.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_OVERLAY, callback)
-        onDispose { activity.onBackInvokedDispatcher.unregisterOnBackInvokedCallback(callback) }
-    }
+    OpenCodeBackHandler(enabled, onBack)
 }
 
 /**

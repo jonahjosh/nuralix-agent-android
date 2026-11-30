@@ -8,10 +8,9 @@ import ai.opencode.core.diagnostics.LabMarks
 import ai.opencode.core.log.AppLog
 import android.media.AudioManager
 import android.content.Context
+import android.os.Build
 import android.os.VibrationEffect
-import android.os.VibrationEffect.Composition
 import android.os.Vibrator
-import android.os.VibratorManager
 import android.provider.Settings
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -88,9 +87,8 @@ fun <T> HapticEffect(haptic: Haptic, trigger: T, condition: (old: T, new: T) -> 
  */
 internal class LiveHaptics(context: Context) {
     private val context = context.applicationContext
-    private val vibrator: Vibrator =
-        (context.getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as VibratorManager).defaultVibrator
-    private val primitives = vibrator.areAllPrimitivesSupported(
+    private val vibrator: Vibrator = appVibrator(context)
+    private val primitives = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && vibrator.areAllPrimitivesSupported(
         Composition.PRIMITIVE_CLICK,
         Composition.PRIMITIVE_TICK,
         Composition.PRIMITIVE_LOW_TICK,
@@ -121,35 +119,8 @@ internal class LiveHaptics(context: Context) {
         Settings.System.getInt(context.contentResolver, Settings.System.HAPTIC_FEEDBACK_ENABLED, 1) != 0
 
     private fun effect(feedback: HapticFeedback): VibrationEffect {
-        if (!primitives) return fallback(feedback)
-        val composition = VibrationEffect.startComposition()
-        when (feedback) {
-            HapticFeedback.Selection -> composition.addPrimitive(Composition.PRIMITIVE_TICK, 0.6f)
-            is HapticFeedback.Impact -> {
-                val (primitive, base) = when (feedback.style) {
-                    HapticFeedback.Style.Light -> Composition.PRIMITIVE_CLICK to 0.5f
-                    HapticFeedback.Style.Medium -> Composition.PRIMITIVE_CLICK to 0.8f
-                    HapticFeedback.Style.Heavy -> Composition.PRIMITIVE_CLICK to 1f
-                    HapticFeedback.Style.Soft -> Composition.PRIMITIVE_LOW_TICK to 0.9f
-                    HapticFeedback.Style.Rigid -> Composition.PRIMITIVE_TICK to 1f
-                }
-                composition.addPrimitive(primitive, (base * feedback.intensity).coerceIn(0f, 1f))
-            }
-            is HapticFeedback.Notification -> when (feedback.kind) {
-                // UINotificationFeedbackGenerator's patterns: two rising taps, two even, three falling.
-                HapticFeedback.Kind.Success -> composition
-                    .addPrimitive(Composition.PRIMITIVE_CLICK, 0.5f)
-                    .addPrimitive(Composition.PRIMITIVE_CLICK, 1f, 90)
-                HapticFeedback.Kind.Warning -> composition
-                    .addPrimitive(Composition.PRIMITIVE_CLICK, 0.9f)
-                    .addPrimitive(Composition.PRIMITIVE_CLICK, 0.9f, 140)
-                HapticFeedback.Kind.Error -> composition
-                    .addPrimitive(Composition.PRIMITIVE_CLICK, 1f)
-                    .addPrimitive(Composition.PRIMITIVE_CLICK, 0.8f, 70)
-                    .addPrimitive(Composition.PRIMITIVE_CLICK, 0.6f, 70)
-            }
-        }
-        return composition.compose()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && primitives) return compositionEffect(feedback)
+        return fallback(feedback)
     }
 
     private fun fallback(feedback: HapticFeedback): VibrationEffect = VibrationEffect.createPredefined(

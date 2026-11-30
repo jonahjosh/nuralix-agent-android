@@ -5,6 +5,7 @@ import ai.opencode.core.log.AppLog
 import android.app.*
 import android.content.Intent
 import android.content.pm.ServiceInfo
+import android.os.Build
 import android.os.IBinder
 import androidx.core.net.toUri
 import kotlinx.coroutines.Dispatchers
@@ -175,7 +176,11 @@ open class VoiceCallService : Service() {
         return START_NOT_STICKY // Never resurrect a microphone after process death.
     }
     protected open fun startMicrophoneForeground(notification: Notification) {
-        startForeground(NOTIFICATION, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            startForeground(NOTIFICATION, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE)
+        } else {
+            startForeground(NOTIFICATION, notification)
+        }
     }
     private fun promoteForeground(target: VoiceCallServiceState): Boolean {
         // A microphone service may only start with RECORD_AUDIO granted (API 34+ throws
@@ -206,7 +211,7 @@ open class VoiceCallService : Service() {
     }
     private fun notification(state: VoiceCallServiceState): Notification {
         val builder = Notification.Builder(this, CHANNEL).setSmallIcon(R.drawable.ic_voice_call_notification)
-            .setContentTitle("OpenCode").setCategory(Notification.CATEGORY_CALL).setOngoing(state.phase != VoiceCallServiceState.Phase.ended)
+            .setContentTitle("Nuralix Agent").setCategory(Notification.CATEGORY_CALL).setOngoing(state.phase != VoiceCallServiceState.Phase.ended)
             .setOnlyAlertOnce(true).setVisibility(Notification.VISIBILITY_PUBLIC)
         val text = when (state.phase) {
             VoiceCallServiceState.Phase.connecting -> getString(R.string.voice_notification_connecting)

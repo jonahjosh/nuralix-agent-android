@@ -3,10 +3,11 @@ package ai.opencode.feature.voice
 import ai.opencode.core.dependencies.*
 import ai.opencode.core.log.AppLog
 import android.content.Context
+import android.os.Build
 import android.os.VibrationAttributes
 import android.os.VibrationEffect
 import android.os.Vibrator
-import android.os.VibratorManager
+import ai.opencode.core.haptics.appVibrator
 import android.provider.Settings
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.Lifecycle
@@ -35,7 +36,7 @@ class VoiceHapticEngine(private val context: Context, private val clock: Clock =
     private data class Scheduled(val kind: Kind, val anchor: Duration, val pattern: VoiceHapticPattern) {
         val end get() = anchor + (pattern.duration + 0.012).seconds
     }
-    private val vibrator: Vibrator = context.getSystemService(VibratorManager::class.java).defaultVibrator
+    private val vibrator: Vibrator = appVibrator(context)
     private val scheduled = mutableListOf<Scheduled>()
     private val lock = Any()
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
@@ -73,8 +74,13 @@ class VoiceHapticEngine(private val context: Context, private val clock: Clock =
         }
         if (amplitudes.all { it == 0 }) { vibrator.cancel(); return }
         val (timings, levels) = waveformSteps(amplitudes)
-        vibrator.vibrate(VibrationEffect.createWaveform(timings, levels, -1),
-            VibrationAttributes.Builder().setUsage(VibrationAttributes.USAGE_TOUCH).build())
+        val effect = VibrationEffect.createWaveform(timings, levels, -1)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            vibrator.vibrate(effect, VibrationAttributes.Builder().setUsage(VibrationAttributes.USAGE_TOUCH).build())
+        } else {
+            @Suppress("DEPRECATION")
+            vibrator.vibrate(effect)
+        }
     }
     override fun cancel(kind: Kind) = synchronized(lock) {
         val now = clock.now()

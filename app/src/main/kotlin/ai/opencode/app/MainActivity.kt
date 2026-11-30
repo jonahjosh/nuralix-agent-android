@@ -208,7 +208,7 @@ class MainActivity : ComponentActivity() {
                     false -> UiModeManager.MODE_NIGHT_NO
                     null -> UiModeManager.MODE_NIGHT_AUTO
                 }
-                uiModeManager.setApplicationNightMode(mode)
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) uiModeManager.setApplicationNightMode(mode)
             }
         }
     }

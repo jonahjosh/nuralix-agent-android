@@ -7,6 +7,7 @@ import ai.opencode.core.motion.MotionRole
 import ai.opencode.core.motion.rememberReduceMotion
 import ai.opencode.core.store.StoreOf
 import ai.opencode.core.store.observe
+import ai.opencode.core.ui.OpenCodeBackHandler
 import ai.opencode.core.ui.OpenCodeIcon
 import ai.opencode.core.ui.OpenCodeMinTapTarget
 import ai.opencode.core.ui.OpenCodeSurfaces
@@ -21,8 +22,6 @@ import ai.opencode.feature.transcript.R as TranscriptR
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
-import android.window.OnBackInvokedCallback
-import android.window.OnBackInvokedDispatcher
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.MutableTransitionState
 import androidx.compose.animation.fadeIn
@@ -293,14 +292,7 @@ private fun CommentField(field: TextFieldState, saved: String, onSave: () -> Uni
 // In the composer's window the keys hear back first; overlay priority takes it before them.
 @Composable
 private fun CommentPanelBackHandler(enabled: Boolean, onBack: () -> Unit) {
-    val activity = LocalContext.current.findActivity() ?: return
-    val currentOnBack by rememberUpdatedState(onBack)
-    DisposableEffect(activity, enabled) {
-        if (!enabled) return@DisposableEffect onDispose { }
-        val callback = OnBackInvokedCallback { currentOnBack() }
-        activity.onBackInvokedDispatcher.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_OVERLAY, callback)
-        onDispose { activity.onBackInvokedDispatcher.unregisterOnBackInvokedCallback(callback) }
-    }
+    OpenCodeBackHandler(enabled, onBack)
 }
 
 private tailrec fun Context.findActivity(): Activity? = when (this) {

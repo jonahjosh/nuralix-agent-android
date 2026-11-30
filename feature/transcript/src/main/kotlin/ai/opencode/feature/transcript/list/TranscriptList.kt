@@ -5,6 +5,7 @@ import ai.opencode.core.diagnostics.PerfTimeline
 import ai.opencode.core.motion.Motion
 import ai.opencode.core.motion.MotionSpring
 import ai.opencode.core.motion.rememberReduceMotion
+import ai.opencode.core.ui.OpenCodeBackHandler
 import ai.opencode.core.ui.OpenCodeTextStyles
 import ai.opencode.core.ui.OpenCodeTheme
 import ai.opencode.core.ui.drawerPanSelectionHandles
@@ -50,8 +51,6 @@ import ai.opencode.feature.transcript.user.UserMessageRun
 import ai.opencode.feature.transcript.user.findActivity
 import android.os.SystemClock
 import android.view.accessibility.AccessibilityManager
-import android.window.OnBackInvokedCallback
-import android.window.OnBackInvokedDispatcher
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.FastOutLinearInEasing
 import androidx.compose.animation.core.MutableTransitionState
@@ -163,14 +162,9 @@ private class TranscriptListPosition(val state: LazyListState, anchor: Pair<Stri
 @Composable
 private fun ReplySelectionBackHandler(selection: TranscriptReplySelection) {
     if (!selection.isSelected || WindowInsets.isImeVisible) return
-    val activity = LocalContext.current.findActivity() ?: return
-    DisposableEffect(activity, selection) {
-        val callback = OnBackInvokedCallback { selection.clear(byReader = true) }
-        // At the app's own priority, registered as the selection begins: what opens over it later
-        // (the drawer, a menu, an in-window sheet) registers after it and takes Back first.
-        activity.onBackInvokedDispatcher.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, callback)
-        onDispose { activity.onBackInvokedDispatcher.unregisterOnBackInvokedCallback(callback) }
-    }
+    // Registered as the selection begins: what opens over it later (the drawer, a menu, an
+    // in-window sheet) registers after it and takes Back first.
+    OpenCodeBackHandler { selection.clear(byReader = true) }
 }
 
 /** Whether the list hides while a row restored after process death loads ([decide]d on the list's first composition). */

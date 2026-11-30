@@ -11,6 +11,7 @@ import ai.opencode.server.model.PastedText
 import android.net.Uri
 import android.os.Process
 import android.os.SystemClock
+import android.os.Build
 import android.view.WindowInsetsController
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.content.MediaType
@@ -867,6 +868,7 @@ fun ComposerTextInput(
     // this window can control the keys, a field that already has focus asks for them again.
     val view = LocalView.current
     DisposableEffect(view) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) return@DisposableEffect onDispose { }
         val controller = view.windowInsetsController
         var asked = false
         val listener = object : WindowInsetsController.OnControllableInsetsChangedListener {

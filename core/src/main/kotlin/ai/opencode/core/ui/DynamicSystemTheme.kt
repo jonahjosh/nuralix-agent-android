@@ -1,6 +1,8 @@
 package ai.opencode.core.ui
 
 import android.content.Context
+import android.os.Build
+import androidx.annotation.RequiresApi
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
@@ -19,6 +21,7 @@ import androidx.compose.ui.platform.LocalContext
  */
 object DynamicSystemTheme {
     /** The wallpaper's Material colour scheme. */
+    @RequiresApi(Build.VERSION_CODES.S)
     fun colorScheme(context: Context, isDark: Boolean): ColorScheme {
         if (isDark) {
             return dynamicDarkColorScheme(context)
@@ -27,6 +30,7 @@ object DynamicSystemTheme {
     }
 
     /** The System theme's palette built from the wallpaper, for swatches and previews. */
+    @RequiresApi(Build.VERSION_CODES.S)
     fun definition(context: Context): ThemeDefinition {
         return ThemeDefinition(
             id = AppTheme.System,
@@ -136,7 +140,7 @@ object DynamicSystemTheme {
  */
 @Composable
 fun rememberThemeDefinition(theme: AppTheme): ThemeDefinition {
-    if (theme != AppTheme.System) {
+    if (theme != AppTheme.System || Build.VERSION.SDK_INT < Build.VERSION_CODES.S) {
         return ThemePalette.definition(theme)
     }
     val context = LocalContext.current
