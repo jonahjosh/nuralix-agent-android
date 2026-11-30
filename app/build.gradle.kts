@@ -22,14 +22,24 @@ android {
             ?: ("0.1.0" + (providers.environmentVariable("OC_VERSION_SUFFIX").orNull?.let { "-$it" } ?: ""))
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
+    signingConfigs {
+        // CI supplies one long-lived key so each release installs over the last.
+        val keystorePath = providers.environmentVariable("NURALIX_KEYSTORE_PATH").orNull
+        if (keystorePath != null) {
+            create("release") {
+                storeFile = file(keystorePath)
+                storePassword = providers.environmentVariable("NURALIX_KEYSTORE_PASSWORD").get()
+                keyAlias = providers.environmentVariable("NURALIX_KEY_ALIAS").get()
+                keyPassword = providers.environmentVariable("NURALIX_KEY_PASSWORD").get()
+            }
+        }
+    }
     buildTypes {
         debug {
             applicationIdSuffix = ".debug"
         }
         release {
-            // Sideload releases reuse the debug key so they install without a Play upload key.
-            // The build workflow caches that key, so successive builds keep the same signature.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
             // R8 is what makes Compose fast in release: it strips the debug-only paths, inlines
             // and devirtualises the runtime. Libraries ship their own keep rules;
             // proguard-rules.pro holds workarounds.
