@@ -18,8 +18,12 @@ Builds are produced by GitHub Actions, not from a local Android SDK:
   [`nuralix-latest`](../../releases/tag/nuralix-latest) pre-release.
 - To build on demand, open **Actions → Build APK → Run workflow**.
 
-The release APK is signed with the CI debug key so it can be installed directly. Android may
-ask you to allow installs from your browser or file manager the first time.
+The release APK is signed with the fork's release key so it installs directly. Android may ask
+you to allow installs from your browser or file manager the first time.
+
+If Android says **"App not installed"**, uninstall any build made before the release key was
+introduced once; those builds used a different throwaway key. Also check the download is exactly
+the size shown on the release page.
 
 ## Pair with your computer
 

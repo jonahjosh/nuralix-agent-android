@@ -1,10 +1,10 @@
 # Builds installable APKs on every push to main and on demand.
 #
 # - Debug APK: app/build/outputs/apk/debug/app-debug.apk
-# - Release APK: minified and signed with a cached debug key, so it installs directly.
+# - Release APK: minified and signed with the long-lived release key, so it installs directly.
 # - The release APK is also published as the rolling `nuralix-latest` pre-release.
 #
-# No secrets are needed. The signing key lives in the Actions cache, not in the repository.
+# The release key lives in Actions secrets, not in the repository.
 name: Build APK
 
 on:
@@ -50,11 +50,24 @@ jobs:
       - name: Prefer Google's Maven Central mirror
         run: install -Dm644 .github/gradle/maven-mirror.init.gradle.kts "${GRADLE_USER_HOME:-$HOME/.gradle}/init.d/maven-mirror.init.gradle.kts"
 
-      # Keep one signing key across runs so a new APK installs over the previous one.
-      - uses: actions/cache@v4
-        with:
-          path: ~/.android/debug.keystore
-          key: nuralix-debug-keystore-v1
+      - name: Decode the release signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.NURALIX_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.NURALIX_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.NURALIX_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.NURALIX_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::warning::NURALIX_KEYSTORE_BASE64 is missing; release builds will use the debug key."
+            exit 0
+          fi
+          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/nuralix-release.keystore"
+          {
+            echo "NURALIX_KEYSTORE_PATH=$RUNNER_TEMP/nuralix-release.keystore"
+            echo "NURALIX_KEYSTORE_PASSWORD=$KEYSTORE_PASSWORD"
+            echo "NURALIX_KEY_ALIAS=$KEY_ALIAS"
+            echo "NURALIX_KEY_PASSWORD=$KEY_PASSWORD"
+          } >> "$GITHUB_ENV"
 
       - name: Build debug and release APKs
         run: ./gradlew :app:assembleDebug :app:assembleRelease --stacktrace
@@ -115,13 +128,29 @@ jobs:
 
       - name: Update the nuralix-latest pre-release
         run: |
+          apk=Nuralix-Agent-Android-universal.apk
+          size=$(stat -c%s "$apk")
+          sha=$(sha256sum "$apk" | cut -d' ' -f1)
           title="nuralix-latest · ${GITHUB_SHA::7}"
-          notes="Release APK of main at ${GITHUB_SHA} (version 0.1.0-${GITHUB_SHA::7}, code ${GITHUB_RUN_NUMBER}). Signed with the CI key; no Play services or Play upload key are involved."
+          cat > notes.md <<EOF
+          Nuralix Agent for Android, built from ${GITHUB_SHA} (version 0.1.0-${GITHUB_SHA::7}, code ${GITHUB_RUN_NUMBER}).
+
+          APK: ${apk}
+          Size: ${size} bytes
+          SHA-256: ${sha}
+
+          Install:
+          1. Uninstall any Nuralix Agent build made before this release. Those builds used a new key every time, so Android reports "App not installed" over them.
+          2. Allow installs from your browser or file manager.
+          3. Check the download is exactly ${size} bytes.
+
+          This build and later ones share one sideload key, so updates install over each other. No Play upload key is involved.
+          EOF
           if gh release view nuralix-latest > /dev/null 2>&1; then
             gh api -X PATCH "repos/${GH_REPO}/git/refs/tags/nuralix-latest" -f sha="${GITHUB_SHA}" -F force=true > /dev/null
-            gh release edit nuralix-latest --title "$title" --notes "$notes" --prerelease
-            gh release upload nuralix-latest Nuralix-Agent-Android-universal.apk --clobber
+            gh release edit nuralix-latest --title "$title" --notes-file notes.md --prerelease
+            gh release upload nuralix-latest "$apk" --clobber
           else
-            gh release create nuralix-latest Nuralix-Agent-Android-universal.apk \
-              --prerelease --latest=false --target "${GITHUB_SHA}" --title "$title" --notes "$notes"
+            gh release create nuralix-latest "$apk" \
+              --prerelease --latest=false --target "${GITHUB_SHA}" --title "$title" --notes-file notes.md
           fi
